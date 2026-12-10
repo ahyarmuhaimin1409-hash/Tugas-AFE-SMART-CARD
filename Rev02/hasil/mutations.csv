@@ -1,0 +1,7 @@
+mutation,oracle,first_us,expected_pass,test
+control,PASS,,True,PASS
+missing,edge/time,37.04,False,PASS
+extra,edge/time,16.0,False,PASS
+late,edge/time,24.93,False,PASS
+inside,PASS,,True,PASS
+outside,edge/time,24.69,False,PASS

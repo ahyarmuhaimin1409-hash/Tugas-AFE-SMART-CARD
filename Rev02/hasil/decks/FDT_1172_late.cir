@@ -1,0 +1,27 @@
+* FD01 | Educational AFE model
+Vsrc drive 0 sin(0 1 13.56meg)
+Rdriver drive primary 25
+Creader primary pr 1.37759286328e-10
+Rreader pr pcoil 1
+Lreader pcoil 0 1u
+Ltag tcoil 0 1.5u
+Klink Lreader Ltag 0.12
+Rtag tcoil rf 5
+Ctune rf 0 9.18395242188e-11
+Rloss rf 0 10k
+Denv rf env Dsch
+.model Dsch D(Is=2u N=1.06 Rs=3 Cjo=2p)
+Rdis env 0 10k
+Cenv env 0 47p
+Bpermit en 0 V=u(time-139.88999999999896u)
+Bgate gate 0 V=v(en)*u(sin(2*pi*847500*(time-139.88999999999896u)+.01))*1
+Smod rf load gate 0 m
+.model m SW(Ron=2 Roff=1e9 Vt=0.5 Vh=0)
+Rload load 0 330
+.control
+set wr_singlescale
+set numdgt=10
+tran 5n 142.280678u 0 2n
+wrdata wave.dat v(en) v(gate) v(load)
+.endc
+.end

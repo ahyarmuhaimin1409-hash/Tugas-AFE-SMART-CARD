@@ -1,0 +1,13 @@
+v {xschem version=3.4.5 file_version=1.2}
+G {}
+K {type=primitive
+format="@name @pinlist LOAD"
+template="name=Xload1"}
+V {}
+S {}
+E {}
+P 4 5 -40 -26 40 -26 40 26 -40 26 -40 -26 {}
+T {SW + 330} -35 -7 0 0 .26 .26 {}
+B 5 -42.5 -12.5 -37.5 -7.5 {name=RF dir=inout}
+B 5 -42.5 7.5 -37.5 12.5 {name=GATE dir=in}
+B 5 37.5 -2.5 42.5 2.5 {name=MON dir=out}

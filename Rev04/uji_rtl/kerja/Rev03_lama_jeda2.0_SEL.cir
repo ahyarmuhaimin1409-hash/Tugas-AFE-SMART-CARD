@@ -1,0 +1,24 @@
+* Rev03_lama_jeda2.0_SEL
+Bdrive drive 0 V=1*(1-((u(time-4e-06)-u(time-6e-06))+(u(time-1.81592920354e-05)-u(time-2.01592920354e-05))+(u(time-2.7598820059e-05)-u(time-2.9598820059e-05))+(u(time-4.17581120944e-05)-u(time-4.37581120944e-05))+(u(time-5.59174041298e-05)-u(time-5.79174041298e-05))+(u(time-7.00766961652e-05)-u(time-7.20766961652e-05))+(u(time-8.42359882006e-05)-u(time-8.62359882006e-05))+(u(time-9.36755162242e-05)-u(time-9.56755162242e-05))+(u(time-0.00010783480826)-u(time-0.00010983480826))+(u(time-0.000117274336283)-u(time-0.000119274336283))+(u(time-0.000126713864307)-u(time-0.000128713864307))+(u(time-0.00013615339233)-u(time-0.00013815339233))+(u(time-0.000150312684366)-u(time-0.000152312684366))+(u(time-0.000164471976401)-u(time-0.000166471976401))+(u(time-0.000173911504425)-u(time-0.000175911504425))))*sin(2*pi*13.56meg*time)
+Rdriver drive primary 25
+Creader primary pr 1.37759286328e-10
+Rreader pr pcoil 1
+Lreader pcoil 0 1u
+Ltag tcoil 0 1.5u
+Klink Lreader Ltag 0.12
+Rtag tcoil rf 5
+Ctune rf 0 9.18395242188e-11
+Rloss rf 0 10k
+Denv rf env Dsch
+.model Dsch D(Is=2u N=1.06 Rs=3 Cjo=2p)
+Rdis env 0 10k
+Cenv env 0 47p
+Bsense sense 0 V=min(v(env),9)+0*sin(2*pi*2meg*time)
+Brx rx 0 V=3.3*u(v(sense)-0.4)
+.control
+set wr_singlescale
+set numdgt=10
+tran 5n 202.230u 0 2n
+wrdata Rev03_lama_jeda2.0_SEL.dat v(rx)
+.endc
+.end

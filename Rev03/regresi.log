@@ -1,0 +1,15 @@
+baseline 47 10 0.4 9 180 0 1001 valid 8  PASS
+baseline 47 10 0.4 9 180 5 1001 valid 8  PASS
+slow 100 10 0.4 9 180 0  marker absent 0 missing by 6.2900 us FAIL
+slow 100 10 0.4 9 180 5  marker absent 0 missing by 6.2900 us FAIL
+repair_RC 100 4.7 0.4 9 180 0 1001 valid 8  PASS
+repair_RC 100 4.7 0.4 9 180 5 1001 valid 8  PASS
+clip 47 10 0.4 0.25 180 0  marker absent 0 missing by 6.2900 us FAIL
+clip 47 10 0.4 0.25 180 5  marker absent 0 missing by 6.2900 us FAIL
+threshold 47 10 4 9 180 0  marker absent 0 missing by 6.2900 us FAIL
+threshold 47 10 4 9 180 5  marker absent 0 missing by 6.2900 us FAIL
+phase0 47 10 0.4 9 0 0 1001 valid 8  PASS
+phase0 47 10 0.4 9 0 5 1001 valid 8  PASS
+nominal 0 0  PASS
+bypass 1182 948 5.1791622234 FAIL
+protected 0 0  PASS

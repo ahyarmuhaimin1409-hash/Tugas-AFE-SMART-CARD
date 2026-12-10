@@ -1,0 +1,41 @@
+desain,kondisi,frame,fase_clock_ns,jeda_keluar_min_us,jeda_keluar_min_siklus,byte_rtl,eof_rtl,paritas_error,verdict
+Rev03_lama,nominal,REQA,0,1.364,18.5,-,EOF short=0 bits=8,0,GAGAL
+Rev03_lama,nominal,REQA,37,1.364,18.5,26,EOF short=1 bits=7,0,LOLOS
+Rev03_lama,nominal,SEL,0,1.364,18.5,-,EOF short=0 bits=8,0,GAGAL
+Rev03_lama,nominal,SEL,37,1.364,18.5,93 20,EOF short=0 bits=8,0,LOLOS
+Rev03_lama,jeda2.0,REQA,0,1.068,14.5,-,EOF short=0 bits=8,0,GAGAL
+Rev03_lama,jeda2.0,REQA,37,1.068,14.5,-,EOF short=0 bits=8,0,GAGAL
+Rev03_lama,jeda2.0,SEL,0,1.068,14.5,-,EOF short=0 bits=8,0,GAGAL
+Rev03_lama,jeda2.0,SEL,37,1.068,14.5,-,EOF short=0 bits=8,0,GAGAL
+Rev03_lama,jeda2.0_drive0.55,REQA,0,0.05,0.7,26,EOF short=1 bits=7,0,LOLOS
+Rev03_lama,jeda2.0_drive0.55,REQA,37,0.05,0.7,26,EOF short=1 bits=7,0,LOLOS
+Rev03_lama,jeda2.0_drive0.55,SEL,0,0.05,0.7,93 20,EOF short=0 bits=8,0,LOLOS
+Rev03_lama,jeda2.0_drive0.55,SEL,37,0.05,0.7,93 20,EOF short=0 bits=8,0,LOLOS
+Rev03_lama,jeda2.0_noise0.10,REQA,0,0.094,1.3,-,EOF short=0 bits=8,0,GAGAL
+Rev03_lama,jeda2.0_noise0.10,REQA,37,0.094,1.3,-,EOF short=0 bits=8,0,GAGAL
+Rev03_lama,jeda2.0_noise0.10,SEL,0,0.168,2.3,-,EOF short=0 bits=8,0,GAGAL
+Rev03_lama,jeda2.0_noise0.10,SEL,37,0.168,2.3,-,EOF short=0 bits=8,0,GAGAL
+Rev03_lama,jeda2.0_Ct1.2,REQA,0,1.468,19.9,26,EOF short=1 bits=7,0,LOLOS
+Rev03_lama,jeda2.0_Ct1.2,REQA,37,1.468,19.9,26,EOF short=1 bits=7,0,LOLOS
+Rev03_lama,jeda2.0_Ct1.2,SEL,0,1.468,19.9,93 20,EOF short=0 bits=8,0,LOLOS
+Rev03_lama,jeda2.0_Ct1.2,SEL,37,1.468,19.9,93 20,EOF short=0 bits=8,0,LOLOS
+Rev04_baru,nominal,REQA,0,2.113,28.6,26,EOF short=1 bits=7,0,LOLOS
+Rev04_baru,nominal,REQA,37,2.113,28.6,26,EOF short=1 bits=7,0,LOLOS
+Rev04_baru,nominal,SEL,0,2.112,28.6,93 20,EOF short=0 bits=8,0,LOLOS
+Rev04_baru,nominal,SEL,37,2.112,28.6,93 20,EOF short=0 bits=8,0,LOLOS
+Rev04_baru,jeda2.0,REQA,0,1.817,24.6,26,EOF short=1 bits=7,0,LOLOS
+Rev04_baru,jeda2.0,REQA,37,1.817,24.6,26,EOF short=1 bits=7,0,LOLOS
+Rev04_baru,jeda2.0,SEL,0,1.817,24.6,93 20,EOF short=0 bits=8,0,LOLOS
+Rev04_baru,jeda2.0,SEL,37,1.817,24.6,93 20,EOF short=0 bits=8,0,LOLOS
+Rev04_baru,jeda2.0_drive0.55,REQA,0,2.034,27.6,26,EOF short=1 bits=7,0,LOLOS
+Rev04_baru,jeda2.0_drive0.55,REQA,37,2.034,27.6,26,EOF short=1 bits=7,0,LOLOS
+Rev04_baru,jeda2.0_drive0.55,SEL,0,2.034,27.6,93 20,EOF short=0 bits=8,0,LOLOS
+Rev04_baru,jeda2.0_drive0.55,SEL,37,2.034,27.6,93 20,EOF short=0 bits=8,0,LOLOS
+Rev04_baru,jeda2.0_noise0.10,REQA,0,1.802,24.4,26,EOF short=1 bits=7,0,LOLOS
+Rev04_baru,jeda2.0_noise0.10,REQA,37,1.802,24.4,26,EOF short=1 bits=7,0,LOLOS
+Rev04_baru,jeda2.0_noise0.10,SEL,0,1.802,24.4,93 20,EOF short=0 bits=8,0,LOLOS
+Rev04_baru,jeda2.0_noise0.10,SEL,37,1.802,24.4,93 20,EOF short=0 bits=8,0,LOLOS
+Rev04_baru,jeda2.0_Ct1.2,REQA,0,2.017,27.3,26,EOF short=1 bits=7,0,LOLOS
+Rev04_baru,jeda2.0_Ct1.2,REQA,37,2.017,27.3,26,EOF short=1 bits=7,0,LOLOS
+Rev04_baru,jeda2.0_Ct1.2,SEL,0,2.017,27.3,93 20,EOF short=0 bits=8,0,LOLOS
+Rev04_baru,jeda2.0_Ct1.2,SEL,37,2.017,27.3,93 20,EOF short=0 bits=8,0,LOLOS

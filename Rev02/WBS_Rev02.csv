@@ -1,0 +1,21 @@
+WBS,Berkas,Evidence,Penerimaan penuh,Penanggung jawab/usulan
+A1-D1,afe_icd.md,"hasil/trace_combined.csv dan netlist RX22, TX01",BLOCKED,R4 memeriksa kontrak serta datasheet board sebelum tanda tangan.
+A1-D2,antenna_matching_calc.md,"hasil/matching.csv; run_revision.py, fungsi ac",BLOCKED,A1/R4 mengganti asumsi dengan data komponen dan pengukuran.
+A1-D3,afe_boundary_model.md,hasil/trace_combined.csv; hasil/rx_sweep.csv,BLOCKED,R4 menyamakan sampling dengan R1 aktual.
+A1-D4,fpga_io_safety_check.md,Kontrak TP di afe_icd.md,BLOCKED,"R4 dan mentor mencocokkan skema serta datasheet aktual, menyetujui proteksi dan kondisi power-up sebelum bench."
+A1-D5,afe_release_report.md,hasil/matching.csv; instrument_log.md,BLOCKED,A1 menangani parameter pasif; R4 memegang penerimaan antarmuka.
+A2-D1,pcd_downlink_spec.md,hasil/frames.csv; rf_oracle.py,BLOCKED,"R1 menetapkan framing tim, parity, CRC dan cara memperoleh riwayat awal."
+A2-D2,afe_rx_model.md,hasil/rx_sweep.csv dan direktori hasil/decks,BLOCKED,A2 memeriksa pengaruh noise aktual dan toleransi komponen.
+A2-D3,rx_integration.md,hasil/frames.csv; hasil/rx_symbol_trace.csv; hasil/rx_sweep.csv,BLOCKED,"R1 menghubungkan DUT dan membandingkan raw, sync, symbol, valid/error."
+A2-D4,rx_hw_capture_or_fallback.md,hasil/rx_symbol_trace.csv dan hasil/trace_combined.csv,BLOCKED,"R1 memerlukan RTL-SIM tim, kemudian capture ILA sesudah G0 hardware."
+A2-D5,rx_sensitivity_release.md,hasil/rx_sweep.csv; RX03/RX22 dalam hasil awal,BLOCKED,R1 menilai residual risk dan melakukan defense baru.
+A3-D1,picc_tx_contract.md,hasil/decks/T_0.01_reset_bypass_baseline.cir,BLOCKED,R2 memastikan default power-up dan error aktual.
+A3-D2,load_mod_schematic_model.md,hasil/load.csv,BLOCKED,A3 memilih komponen; mentor memeriksa rating aktual.
+A3-D3,tx_timing.md,hasil/tx_afe_timing.csv; regression.py,BLOCKED,R2/R4 mengganti scheduler model dengan DUT dan mencatat timestamp boundary yang sama.
+A3-D4,tx_fpga_waveform.md,hasil/decks dan hasil/logs berawalan T_; antarmuka/,BLOCKED,"R2 menilai digital capture, mentor menyetujui RF bench secara terpisah."
+A3-D5,tx_rf_release.md,hasil/rf_fault_log.csv; regression.py,BLOCKED,R2 mengulang fault pada RTL dan driver tim.
+A4-D1,testplan_notes.md,rf_testplan.csv,BLOCKED,F4 memeriksa apakah kriteria benar terhadap persyaratan sebelum menerima hasil.
+A4-D2,oracle_tests.md,rf_oracle.py; regression.py; hasil/mutations.csv,BLOCKED,F4 perlu menetapkan expected dari spesifikasi eksternal untuk mengurangi kesalahan bersama.
+A4-D3,clean_run.md,hasil/replay.log; hasil/rf_fault_log.csv; SHA256_Rev02.txt pada root,BLOCKED,"F4 menjalankan ulang secara independen, mencatat versi dan verdict."
+A4-D4,instrument_log.md,hasil/matching.csv; trace_combined.csv di hasil/,BLOCKED,A4 mencatat alat; mentor menentukan kesiapan sebelum uji.
+A4-D5,rf_independent_signoff.md,rf_testplan.csv; WBS_Rev02.csv,BLOCKED,"F4 dan mentor mengisi nama, tanggal, verdict dan alasan setelah peninjauan."

@@ -1,0 +1,4 @@
+kasus,sampel_gate_salah,sampel_arus_saat_inhibit,pertama_us,verdict
+nominal,0,0,,PASS
+bypass,1182,948,5.1791622234,FAIL
+protected,0,0,,PASS

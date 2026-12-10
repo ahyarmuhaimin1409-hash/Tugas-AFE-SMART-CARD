@@ -1,0 +1,13 @@
+kasus,Cenv_pF,Rdis_kohm,Vt_V,clip_V,fase_RF_deg,fase_clock_ns,bits,status_decoder,tepi_sync,penyimpangan_pertama,verdict
+baseline,47,10,0.4,9,180,0,1001,valid,8,,PASS
+baseline,47,10,0.4,9,180,5,1001,valid,8,,PASS
+slow,100,10,0.4,9,180,0,,marker absent,0,missing by 6.2900 us,FAIL
+slow,100,10,0.4,9,180,5,,marker absent,0,missing by 6.2900 us,FAIL
+repair_RC,100,4.7,0.4,9,180,0,1001,valid,8,,PASS
+repair_RC,100,4.7,0.4,9,180,5,1001,valid,8,,PASS
+clip,47,10,0.4,0.25,180,0,,marker absent,0,missing by 6.2900 us,FAIL
+clip,47,10,0.4,0.25,180,5,,marker absent,0,missing by 6.2900 us,FAIL
+threshold,47,10,4,9,180,0,,marker absent,0,missing by 6.2900 us,FAIL
+threshold,47,10,4,9,180,5,,marker absent,0,missing by 6.2900 us,FAIL
+phase0,47,10,0.4,9,0,0,1001,valid,8,,PASS
+phase0,47,10,0.4,9,0,5,1001,valid,8,,PASS

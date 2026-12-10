@@ -1,0 +1,38 @@
+stdout ******
+stdout ** ngspice-42 shared library
+stdout ** Creation Date: Sun Mar 31 20:15:14 UTC 2024
+stdout ******
+stdout ******
+stdout ** ngspice-42 : Circuit level simulation program
+stdout ** Compiled with KLU Direct Linear Solver
+stdout ** The U. C. Berkeley CAD Group
+stdout ** Copyright 1985-1994, Regents of the University of California.
+stdout ** Copyright 2001-2023, The ngspice team.
+stdout ** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+stdout ** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+stdout ** Creation Date: Sun Mar 31 20:15:14 UTC 2024
+stdout ******
+stdout Note: No compatibility mode selected!
+stdout Circuit: * rx19 | educational afe model
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stderr Using SPARSE 1.3 as Direct Linear Solver
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout drive                                        0
+stdout primary                                      0
+stdout pr                                           0
+stdout pcoil                                        0
+stdout tcoil                                        0
+stdout rf                                 2.26654e-21
+stdout env                               -2.13162e-18
+stdout sense                             -2.13162e-18
+stdout rail                                       3.3
+stdout rx                                 0.000329967
+stdout bsense#branch                                0
+stdout bdrive#branch                                0
+stdout ltag#branch                        4.53309e-22
+stdout lreader#branch                               0
+stdout vlogic#branch                     -3.29967e-09
+stdout No. of Data Rows : 21981

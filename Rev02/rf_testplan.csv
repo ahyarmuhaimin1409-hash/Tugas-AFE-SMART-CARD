@@ -1,0 +1,161 @@
+ID,WBS,Stimulus,Unit,Oracle,Toleransi,Reviewer diminta,Level,Evidence
+rx_sweep.csv#1,A2-D2,phase_deg=0 | noise_Vpk=0 | drive_Vpk=1 | Cenv_pF=47 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#2,A2-D2,phase_deg=0 | noise_Vpk=0 | drive_Vpk=1 | Cenv_pF=47 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#3,A2-D2,phase_deg=0 | noise_Vpk=0 | drive_Vpk=1 | Cenv_pF=100 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#4,A2-D2,phase_deg=0 | noise_Vpk=0 | drive_Vpk=1 | Cenv_pF=100 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#5,A2-D2,phase_deg=0 | noise_Vpk=0 | drive_Vpk=0.55 | Cenv_pF=47 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#6,A2-D2,phase_deg=0 | noise_Vpk=0 | drive_Vpk=0.55 | Cenv_pF=47 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#7,A2-D2,phase_deg=0 | noise_Vpk=0 | drive_Vpk=0.55 | Cenv_pF=100 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#8,A2-D2,phase_deg=0 | noise_Vpk=0 | drive_Vpk=0.55 | Cenv_pF=100 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#9,A2-D2,phase_deg=0 | noise_Vpk=0.1 | drive_Vpk=1 | Cenv_pF=47 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#10,A2-D2,phase_deg=0 | noise_Vpk=0.1 | drive_Vpk=1 | Cenv_pF=47 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#11,A2-D2,phase_deg=0 | noise_Vpk=0.1 | drive_Vpk=1 | Cenv_pF=100 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#12,A2-D2,phase_deg=0 | noise_Vpk=0.1 | drive_Vpk=1 | Cenv_pF=100 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#13,A2-D2,phase_deg=0 | noise_Vpk=0.1 | drive_Vpk=0.55 | Cenv_pF=47 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#14,A2-D2,phase_deg=0 | noise_Vpk=0.1 | drive_Vpk=0.55 | Cenv_pF=47 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#15,A2-D2,phase_deg=0 | noise_Vpk=0.1 | drive_Vpk=0.55 | Cenv_pF=100 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#16,A2-D2,phase_deg=0 | noise_Vpk=0.1 | drive_Vpk=0.55 | Cenv_pF=100 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#17,A2-D2,phase_deg=90 | noise_Vpk=0 | drive_Vpk=1 | Cenv_pF=47 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#18,A2-D2,phase_deg=90 | noise_Vpk=0 | drive_Vpk=1 | Cenv_pF=47 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#19,A2-D2,phase_deg=90 | noise_Vpk=0 | drive_Vpk=1 | Cenv_pF=100 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#20,A2-D2,phase_deg=90 | noise_Vpk=0 | drive_Vpk=1 | Cenv_pF=100 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#21,A2-D2,phase_deg=90 | noise_Vpk=0 | drive_Vpk=0.55 | Cenv_pF=47 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#22,A2-D2,phase_deg=90 | noise_Vpk=0 | drive_Vpk=0.55 | Cenv_pF=47 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#23,A2-D2,phase_deg=90 | noise_Vpk=0 | drive_Vpk=0.55 | Cenv_pF=100 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#24,A2-D2,phase_deg=90 | noise_Vpk=0 | drive_Vpk=0.55 | Cenv_pF=100 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#25,A2-D2,phase_deg=90 | noise_Vpk=0.1 | drive_Vpk=1 | Cenv_pF=47 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#26,A2-D2,phase_deg=90 | noise_Vpk=0.1 | drive_Vpk=1 | Cenv_pF=47 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#27,A2-D2,phase_deg=90 | noise_Vpk=0.1 | drive_Vpk=1 | Cenv_pF=100 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#28,A2-D2,phase_deg=90 | noise_Vpk=0.1 | drive_Vpk=1 | Cenv_pF=100 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#29,A2-D2,phase_deg=90 | noise_Vpk=0.1 | drive_Vpk=0.55 | Cenv_pF=47 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#30,A2-D2,phase_deg=90 | noise_Vpk=0.1 | drive_Vpk=0.55 | Cenv_pF=47 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#31,A2-D2,phase_deg=90 | noise_Vpk=0.1 | drive_Vpk=0.55 | Cenv_pF=100 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#32,A2-D2,phase_deg=90 | noise_Vpk=0.1 | drive_Vpk=0.55 | Cenv_pF=100 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#33,A2-D2,phase_deg=180 | noise_Vpk=0 | drive_Vpk=1 | Cenv_pF=47 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#34,A2-D2,phase_deg=180 | noise_Vpk=0 | drive_Vpk=1 | Cenv_pF=47 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#35,A2-D2,phase_deg=180 | noise_Vpk=0 | drive_Vpk=1 | Cenv_pF=100 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#36,A2-D2,phase_deg=180 | noise_Vpk=0 | drive_Vpk=1 | Cenv_pF=100 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#37,A2-D2,phase_deg=180 | noise_Vpk=0 | drive_Vpk=0.55 | Cenv_pF=47 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#38,A2-D2,phase_deg=180 | noise_Vpk=0 | drive_Vpk=0.55 | Cenv_pF=47 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#39,A2-D2,phase_deg=180 | noise_Vpk=0 | drive_Vpk=0.55 | Cenv_pF=100 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#40,A2-D2,phase_deg=180 | noise_Vpk=0 | drive_Vpk=0.55 | Cenv_pF=100 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#41,A2-D2,phase_deg=180 | noise_Vpk=0.1 | drive_Vpk=1 | Cenv_pF=47 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#42,A2-D2,phase_deg=180 | noise_Vpk=0.1 | drive_Vpk=1 | Cenv_pF=47 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#43,A2-D2,phase_deg=180 | noise_Vpk=0.1 | drive_Vpk=1 | Cenv_pF=100 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#44,A2-D2,phase_deg=180 | noise_Vpk=0.1 | drive_Vpk=1 | Cenv_pF=100 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#45,A2-D2,phase_deg=180 | noise_Vpk=0.1 | drive_Vpk=0.55 | Cenv_pF=47 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#46,A2-D2,phase_deg=180 | noise_Vpk=0.1 | drive_Vpk=0.55 | Cenv_pF=47 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#47,A2-D2,phase_deg=180 | noise_Vpk=0.1 | drive_Vpk=0.55 | Cenv_pF=100 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#48,A2-D2,phase_deg=180 | noise_Vpk=0.1 | drive_Vpk=0.55 | Cenv_pF=100 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#49,A2-D2,phase_deg=270 | noise_Vpk=0 | drive_Vpk=1 | Cenv_pF=47 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#50,A2-D2,phase_deg=270 | noise_Vpk=0 | drive_Vpk=1 | Cenv_pF=47 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#51,A2-D2,phase_deg=270 | noise_Vpk=0 | drive_Vpk=1 | Cenv_pF=100 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#52,A2-D2,phase_deg=270 | noise_Vpk=0 | drive_Vpk=1 | Cenv_pF=100 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#53,A2-D2,phase_deg=270 | noise_Vpk=0 | drive_Vpk=0.55 | Cenv_pF=47 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#54,A2-D2,phase_deg=270 | noise_Vpk=0 | drive_Vpk=0.55 | Cenv_pF=47 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#55,A2-D2,phase_deg=270 | noise_Vpk=0 | drive_Vpk=0.55 | Cenv_pF=100 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#56,A2-D2,phase_deg=270 | noise_Vpk=0 | drive_Vpk=0.55 | Cenv_pF=100 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#57,A2-D2,phase_deg=270 | noise_Vpk=0.1 | drive_Vpk=1 | Cenv_pF=47 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#58,A2-D2,phase_deg=270 | noise_Vpk=0.1 | drive_Vpk=1 | Cenv_pF=47 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#59,A2-D2,phase_deg=270 | noise_Vpk=0.1 | drive_Vpk=1 | Cenv_pF=100 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#60,A2-D2,phase_deg=270 | noise_Vpk=0.1 | drive_Vpk=1 | Cenv_pF=100 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#61,A2-D2,phase_deg=270 | noise_Vpk=0.1 | drive_Vpk=0.55 | Cenv_pF=47 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#62,A2-D2,phase_deg=270 | noise_Vpk=0.1 | drive_Vpk=0.55 | Cenv_pF=47 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#63,A2-D2,phase_deg=270 | noise_Vpk=0.1 | drive_Vpk=0.55 | Cenv_pF=100 | Ct_ratio=1,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+rx_sweep.csv#64,A2-D2,phase_deg=270 | noise_Vpk=0.1 | drive_Vpk=0.55 | Cenv_pF=100 | Ct_ratio=1.2,µs,6 tepi sesuai tabel 1001,"−0,05 sampai +1,80 per tepi",R1/F4,MODEL,hasil/rx_sweep.csv
+frames.csv#1,A2-D3,expected=0000 | previous=0 | offset_us=4.0,bit,decoded persis expected; valid,0 bit salah,R1,MODEL,hasil/frames.csv
+frames.csv#2,A2-D3,expected=1111 | previous=1 | offset_us=4.23,bit,decoded persis expected; valid,0 bit salah,R1,MODEL,hasil/frames.csv
+frames.csv#3,A2-D3,expected=1001 | previous=0 | offset_us=4.46,bit,decoded persis expected; valid,0 bit salah,R1,MODEL,hasil/frames.csv
+frames.csv#4,A2-D3,expected=0101 | previous=1 | offset_us=4.69,bit,decoded persis expected; valid,0 bit salah,R1,MODEL,hasil/frames.csv
+frames.csv#5,A2-D3,expected=0011 | previous=0 | offset_us=4.92,bit,decoded persis expected; valid,0 bit salah,R1,MODEL,hasil/frames.csv
+frames.csv#6,A2-D3,expected=1100 | previous=1 | offset_us=5.15,bit,decoded persis expected; valid,0 bit salah,R1,MODEL,hasil/frames.csv
+frames.csv#7,A2-D3,expected=0110 | previous=0 | offset_us=5.38,bit,decoded persis expected; valid,0 bit salah,R1,MODEL,hasil/frames.csv
+frames.csv#8,A2-D3,expected=1010 | previous=1 | offset_us=5.61,bit,decoded persis expected; valid,0 bit salah,R1,MODEL,hasil/frames.csv
+frames.csv#9,A2-D3,expected=0001 | previous=0 | offset_us=5.84,bit,decoded persis expected; valid,0 bit salah,R1,MODEL,hasil/frames.csv
+frames.csv#10,A2-D3,expected=1110 | previous=1 | offset_us=6.07,bit,decoded persis expected; valid,0 bit salah,R1,MODEL,hasil/frames.csv
+tx_afe_timing.csv#1,A3-D3,cycles=1172 | mode=nominal,ns,target EOF + N/fc; reset memblokir gate dan arus,±50; jika reset: tanpa crossing 1 mA,R2/R4,MODEL,hasil/tx_afe_timing.csv
+tx_afe_timing.csv#2,A3-D3,cycles=1172 | mode=early,ns,target EOF + N/fc; reset memblokir gate dan arus,±50; jika reset: tanpa crossing 1 mA,R2/R4,MODEL,hasil/tx_afe_timing.csv
+tx_afe_timing.csv#3,A3-D3,cycles=1172 | mode=late,ns,target EOF + N/fc; reset memblokir gate dan arus,±50; jika reset: tanpa crossing 1 mA,R2/R4,MODEL,hasil/tx_afe_timing.csv
+tx_afe_timing.csv#4,A3-D3,cycles=1172 | mode=reset_hold,ns,target EOF + N/fc; reset memblokir gate dan arus,±50; jika reset: tanpa crossing 1 mA,R2/R4,MODEL,hasil/tx_afe_timing.csv
+tx_afe_timing.csv#5,A3-D3,cycles=1236 | mode=nominal,ns,target EOF + N/fc; reset memblokir gate dan arus,±50; jika reset: tanpa crossing 1 mA,R2/R4,MODEL,hasil/tx_afe_timing.csv
+tx_afe_timing.csv#6,A3-D3,cycles=1236 | mode=early,ns,target EOF + N/fc; reset memblokir gate dan arus,±50; jika reset: tanpa crossing 1 mA,R2/R4,MODEL,hasil/tx_afe_timing.csv
+tx_afe_timing.csv#7,A3-D3,cycles=1236 | mode=late,ns,target EOF + N/fc; reset memblokir gate dan arus,±50; jika reset: tanpa crossing 1 mA,R2/R4,MODEL,hasil/tx_afe_timing.csv
+tx_afe_timing.csv#8,A3-D3,cycles=1236 | mode=reset_hold,ns,target EOF + N/fc; reset memblokir gate dan arus,±50; jika reset: tanpa crossing 1 mA,R2/R4,MODEL,hasil/tx_afe_timing.csv
+rf_fault_log.csv#1,A3-D5,phase_rad=0.01 | fault=inverted | stage=baseline,"V, mA, µs",gate dan arus cocok pada baseline/repair; injeksi terdeteksi,"gate >0,5; cek |I| ≥1 mA bila |RF| >0,5 V dan ON stabil",R2/F4,MODEL,hasil/rf_fault_log.csv
+rf_fault_log.csv#2,A3-D5,phase_rad=0.01 | fault=inverted | stage=injected,"V, mA, µs",gate dan arus cocok pada baseline/repair; injeksi terdeteksi,"gate >0,5; cek |I| ≥1 mA bila |RF| >0,5 V dan ON stabil",R2/F4,MODEL,hasil/rf_fault_log.csv
+rf_fault_log.csv#3,A3-D5,phase_rad=0.01 | fault=inverted | stage=repair,"V, mA, µs",gate dan arus cocok pada baseline/repair; injeksi terdeteksi,"gate >0,5; cek |I| ≥1 mA bila |RF| >0,5 V dan ON stabil",R2/F4,MODEL,hasil/rf_fault_log.csv
+rf_fault_log.csv#4,A3-D5,phase_rad=0.01 | fault=reset_bypass | stage=baseline,"V, mA, µs",gate dan arus cocok pada baseline/repair; injeksi terdeteksi,"gate >0,5; cek |I| ≥1 mA bila |RF| >0,5 V dan ON stabil",R2/F4,MODEL,hasil/rf_fault_log.csv
+rf_fault_log.csv#5,A3-D5,phase_rad=0.01 | fault=reset_bypass | stage=injected,"V, mA, µs",gate dan arus cocok pada baseline/repair; injeksi terdeteksi,"gate >0,5; cek |I| ≥1 mA bila |RF| >0,5 V dan ON stabil",R2/F4,MODEL,hasil/rf_fault_log.csv
+rf_fault_log.csv#6,A3-D5,phase_rad=0.01 | fault=reset_bypass | stage=repair,"V, mA, µs",gate dan arus cocok pada baseline/repair; injeksi terdeteksi,"gate >0,5; cek |I| ≥1 mA bila |RF| >0,5 V dan ON stabil",R2/F4,MODEL,hasil/rf_fault_log.csv
+rf_fault_log.csv#7,A3-D5,phase_rad=0.01 | fault=open_switch | stage=baseline,"V, mA, µs",gate dan arus cocok pada baseline/repair; injeksi terdeteksi,"gate >0,5; cek |I| ≥1 mA bila |RF| >0,5 V dan ON stabil",R2/F4,MODEL,hasil/rf_fault_log.csv
+rf_fault_log.csv#8,A3-D5,phase_rad=0.01 | fault=open_switch | stage=injected,"V, mA, µs",gate dan arus cocok pada baseline/repair; injeksi terdeteksi,"gate >0,5; cek |I| ≥1 mA bila |RF| >0,5 V dan ON stabil",R2/F4,MODEL,hasil/rf_fault_log.csv
+rf_fault_log.csv#9,A3-D5,phase_rad=0.01 | fault=open_switch | stage=repair,"V, mA, µs",gate dan arus cocok pada baseline/repair; injeksi terdeteksi,"gate >0,5; cek |I| ≥1 mA bila |RF| >0,5 V dan ON stabil",R2/F4,MODEL,hasil/rf_fault_log.csv
+rf_fault_log.csv#10,A3-D5,phase_rad=0.01 | fault=halfcycle | stage=baseline,"V, mA, µs",gate dan arus cocok pada baseline/repair; injeksi terdeteksi,"gate >0,5; cek |I| ≥1 mA bila |RF| >0,5 V dan ON stabil",R2/F4,MODEL,hasil/rf_fault_log.csv
+rf_fault_log.csv#11,A3-D5,phase_rad=0.01 | fault=halfcycle | stage=injected,"V, mA, µs",gate dan arus cocok pada baseline/repair; injeksi terdeteksi,"gate >0,5; cek |I| ≥1 mA bila |RF| >0,5 V dan ON stabil",R2/F4,MODEL,hasil/rf_fault_log.csv
+rf_fault_log.csv#12,A3-D5,phase_rad=0.01 | fault=halfcycle | stage=repair,"V, mA, µs",gate dan arus cocok pada baseline/repair; injeksi terdeteksi,"gate >0,5; cek |I| ≥1 mA bila |RF| >0,5 V dan ON stabil",R2/F4,MODEL,hasil/rf_fault_log.csv
+rf_fault_log.csv#13,A3-D5,phase_rad=3.15 | fault=inverted | stage=baseline,"V, mA, µs",gate dan arus cocok pada baseline/repair; injeksi terdeteksi,"gate >0,5; cek |I| ≥1 mA bila |RF| >0,5 V dan ON stabil",R2/F4,MODEL,hasil/rf_fault_log.csv
+rf_fault_log.csv#14,A3-D5,phase_rad=3.15 | fault=inverted | stage=injected,"V, mA, µs",gate dan arus cocok pada baseline/repair; injeksi terdeteksi,"gate >0,5; cek |I| ≥1 mA bila |RF| >0,5 V dan ON stabil",R2/F4,MODEL,hasil/rf_fault_log.csv
+rf_fault_log.csv#15,A3-D5,phase_rad=3.15 | fault=inverted | stage=repair,"V, mA, µs",gate dan arus cocok pada baseline/repair; injeksi terdeteksi,"gate >0,5; cek |I| ≥1 mA bila |RF| >0,5 V dan ON stabil",R2/F4,MODEL,hasil/rf_fault_log.csv
+rf_fault_log.csv#16,A3-D5,phase_rad=3.15 | fault=reset_bypass | stage=baseline,"V, mA, µs",gate dan arus cocok pada baseline/repair; injeksi terdeteksi,"gate >0,5; cek |I| ≥1 mA bila |RF| >0,5 V dan ON stabil",R2/F4,MODEL,hasil/rf_fault_log.csv
+rf_fault_log.csv#17,A3-D5,phase_rad=3.15 | fault=reset_bypass | stage=injected,"V, mA, µs",gate dan arus cocok pada baseline/repair; injeksi terdeteksi,"gate >0,5; cek |I| ≥1 mA bila |RF| >0,5 V dan ON stabil",R2/F4,MODEL,hasil/rf_fault_log.csv
+rf_fault_log.csv#18,A3-D5,phase_rad=3.15 | fault=reset_bypass | stage=repair,"V, mA, µs",gate dan arus cocok pada baseline/repair; injeksi terdeteksi,"gate >0,5; cek |I| ≥1 mA bila |RF| >0,5 V dan ON stabil",R2/F4,MODEL,hasil/rf_fault_log.csv
+rf_fault_log.csv#19,A3-D5,phase_rad=3.15 | fault=open_switch | stage=baseline,"V, mA, µs",gate dan arus cocok pada baseline/repair; injeksi terdeteksi,"gate >0,5; cek |I| ≥1 mA bila |RF| >0,5 V dan ON stabil",R2/F4,MODEL,hasil/rf_fault_log.csv
+rf_fault_log.csv#20,A3-D5,phase_rad=3.15 | fault=open_switch | stage=injected,"V, mA, µs",gate dan arus cocok pada baseline/repair; injeksi terdeteksi,"gate >0,5; cek |I| ≥1 mA bila |RF| >0,5 V dan ON stabil",R2/F4,MODEL,hasil/rf_fault_log.csv
+rf_fault_log.csv#21,A3-D5,phase_rad=3.15 | fault=open_switch | stage=repair,"V, mA, µs",gate dan arus cocok pada baseline/repair; injeksi terdeteksi,"gate >0,5; cek |I| ≥1 mA bila |RF| >0,5 V dan ON stabil",R2/F4,MODEL,hasil/rf_fault_log.csv
+rf_fault_log.csv#22,A3-D5,phase_rad=3.15 | fault=halfcycle | stage=baseline,"V, mA, µs",gate dan arus cocok pada baseline/repair; injeksi terdeteksi,"gate >0,5; cek |I| ≥1 mA bila |RF| >0,5 V dan ON stabil",R2/F4,MODEL,hasil/rf_fault_log.csv
+rf_fault_log.csv#23,A3-D5,phase_rad=3.15 | fault=halfcycle | stage=injected,"V, mA, µs",gate dan arus cocok pada baseline/repair; injeksi terdeteksi,"gate >0,5; cek |I| ≥1 mA bila |RF| >0,5 V dan ON stabil",R2/F4,MODEL,hasil/rf_fault_log.csv
+rf_fault_log.csv#24,A3-D5,phase_rad=3.15 | fault=halfcycle | stage=repair,"V, mA, µs",gate dan arus cocok pada baseline/repair; injeksi terdeteksi,"gate >0,5; cek |I| ≥1 mA bila |RF| >0,5 V dan ON stabil",R2/F4,MODEL,hasil/rf_fault_log.csv
+matching.csv#1,A1-D2,k=0.08 | Rtag_ohm=3 | Cprobe_pF=0 | Ct_ratio=1,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#2,A1-D2,k=0.08 | Rtag_ohm=3 | Cprobe_pF=0 | Ct_ratio=1.2,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#3,A1-D2,k=0.08 | Rtag_ohm=3 | Cprobe_pF=10 | Ct_ratio=1,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#4,A1-D2,k=0.08 | Rtag_ohm=3 | Cprobe_pF=10 | Ct_ratio=1.2,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#5,A1-D2,k=0.08 | Rtag_ohm=5 | Cprobe_pF=0 | Ct_ratio=1,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#6,A1-D2,k=0.08 | Rtag_ohm=5 | Cprobe_pF=0 | Ct_ratio=1.2,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#7,A1-D2,k=0.08 | Rtag_ohm=5 | Cprobe_pF=10 | Ct_ratio=1,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#8,A1-D2,k=0.08 | Rtag_ohm=5 | Cprobe_pF=10 | Ct_ratio=1.2,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#9,A1-D2,k=0.08 | Rtag_ohm=9 | Cprobe_pF=0 | Ct_ratio=1,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#10,A1-D2,k=0.08 | Rtag_ohm=9 | Cprobe_pF=0 | Ct_ratio=1.2,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#11,A1-D2,k=0.08 | Rtag_ohm=9 | Cprobe_pF=10 | Ct_ratio=1,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#12,A1-D2,k=0.08 | Rtag_ohm=9 | Cprobe_pF=10 | Ct_ratio=1.2,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#13,A1-D2,k=0.12 | Rtag_ohm=3 | Cprobe_pF=0 | Ct_ratio=1,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#14,A1-D2,k=0.12 | Rtag_ohm=3 | Cprobe_pF=0 | Ct_ratio=1.2,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#15,A1-D2,k=0.12 | Rtag_ohm=3 | Cprobe_pF=10 | Ct_ratio=1,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#16,A1-D2,k=0.12 | Rtag_ohm=3 | Cprobe_pF=10 | Ct_ratio=1.2,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#17,A1-D2,k=0.12 | Rtag_ohm=5 | Cprobe_pF=0 | Ct_ratio=1,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#18,A1-D2,k=0.12 | Rtag_ohm=5 | Cprobe_pF=0 | Ct_ratio=1.2,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#19,A1-D2,k=0.12 | Rtag_ohm=5 | Cprobe_pF=10 | Ct_ratio=1,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#20,A1-D2,k=0.12 | Rtag_ohm=5 | Cprobe_pF=10 | Ct_ratio=1.2,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#21,A1-D2,k=0.12 | Rtag_ohm=9 | Cprobe_pF=0 | Ct_ratio=1,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#22,A1-D2,k=0.12 | Rtag_ohm=9 | Cprobe_pF=0 | Ct_ratio=1.2,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#23,A1-D2,k=0.12 | Rtag_ohm=9 | Cprobe_pF=10 | Ct_ratio=1,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#24,A1-D2,k=0.12 | Rtag_ohm=9 | Cprobe_pF=10 | Ct_ratio=1.2,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#25,A1-D2,k=0.18 | Rtag_ohm=3 | Cprobe_pF=0 | Ct_ratio=1,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#26,A1-D2,k=0.18 | Rtag_ohm=3 | Cprobe_pF=0 | Ct_ratio=1.2,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#27,A1-D2,k=0.18 | Rtag_ohm=3 | Cprobe_pF=10 | Ct_ratio=1,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#28,A1-D2,k=0.18 | Rtag_ohm=3 | Cprobe_pF=10 | Ct_ratio=1.2,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#29,A1-D2,k=0.18 | Rtag_ohm=5 | Cprobe_pF=0 | Ct_ratio=1,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#30,A1-D2,k=0.18 | Rtag_ohm=5 | Cprobe_pF=0 | Ct_ratio=1.2,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#31,A1-D2,k=0.18 | Rtag_ohm=5 | Cprobe_pF=10 | Ct_ratio=1,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#32,A1-D2,k=0.18 | Rtag_ohm=5 | Cprobe_pF=10 | Ct_ratio=1.2,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#33,A1-D2,k=0.18 | Rtag_ohm=9 | Cprobe_pF=0 | Ct_ratio=1,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#34,A1-D2,k=0.18 | Rtag_ohm=9 | Cprobe_pF=0 | Ct_ratio=1.2,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#35,A1-D2,k=0.18 | Rtag_ohm=9 | Cprobe_pF=10 | Ct_ratio=1,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+matching.csv#36,A1-D2,k=0.18 | Rtag_ohm=9 | Cprobe_pF=10 | Ct_ratio=1.2,MHz,puncak Python dan SPICE pada grid sama,"maksimum beda satu bin (0,0125 MHz)",R4,MODEL,hasil/matching.csv
+load.csv#1,A3-D2,Rload_ohm=165 | Ron_ohm=2 | k=0.08,mW,Pavg = R·Irms²; rating aktual OPEN,"selisih identitas numerik <0,001 mW",A3/F4,MODEL,hasil/load.csv
+load.csv#2,A3-D2,Rload_ohm=165 | Ron_ohm=2 | k=0.12,mW,Pavg = R·Irms²; rating aktual OPEN,"selisih identitas numerik <0,001 mW",A3/F4,MODEL,hasil/load.csv
+load.csv#3,A3-D2,Rload_ohm=165 | Ron_ohm=2 | k=0.18,mW,Pavg = R·Irms²; rating aktual OPEN,"selisih identitas numerik <0,001 mW",A3/F4,MODEL,hasil/load.csv
+load.csv#4,A3-D2,Rload_ohm=165 | Ron_ohm=10 | k=0.08,mW,Pavg = R·Irms²; rating aktual OPEN,"selisih identitas numerik <0,001 mW",A3/F4,MODEL,hasil/load.csv
+load.csv#5,A3-D2,Rload_ohm=165 | Ron_ohm=10 | k=0.12,mW,Pavg = R·Irms²; rating aktual OPEN,"selisih identitas numerik <0,001 mW",A3/F4,MODEL,hasil/load.csv
+load.csv#6,A3-D2,Rload_ohm=165 | Ron_ohm=10 | k=0.18,mW,Pavg = R·Irms²; rating aktual OPEN,"selisih identitas numerik <0,001 mW",A3/F4,MODEL,hasil/load.csv
+load.csv#7,A3-D2,Rload_ohm=330 | Ron_ohm=2 | k=0.08,mW,Pavg = R·Irms²; rating aktual OPEN,"selisih identitas numerik <0,001 mW",A3/F4,MODEL,hasil/load.csv
+load.csv#8,A3-D2,Rload_ohm=330 | Ron_ohm=2 | k=0.12,mW,Pavg = R·Irms²; rating aktual OPEN,"selisih identitas numerik <0,001 mW",A3/F4,MODEL,hasil/load.csv
+load.csv#9,A3-D2,Rload_ohm=330 | Ron_ohm=2 | k=0.18,mW,Pavg = R·Irms²; rating aktual OPEN,"selisih identitas numerik <0,001 mW",A3/F4,MODEL,hasil/load.csv
+load.csv#10,A3-D2,Rload_ohm=330 | Ron_ohm=10 | k=0.08,mW,Pavg = R·Irms²; rating aktual OPEN,"selisih identitas numerik <0,001 mW",A3/F4,MODEL,hasil/load.csv
+load.csv#11,A3-D2,Rload_ohm=330 | Ron_ohm=10 | k=0.12,mW,Pavg = R·Irms²; rating aktual OPEN,"selisih identitas numerik <0,001 mW",A3/F4,MODEL,hasil/load.csv
+load.csv#12,A3-D2,Rload_ohm=330 | Ron_ohm=10 | k=0.18,mW,Pavg = R·Irms²; rating aktual OPEN,"selisih identitas numerik <0,001 mW",A3/F4,MODEL,hasil/load.csv
+load.csv#13,A3-D2,Rload_ohm=680 | Ron_ohm=2 | k=0.08,mW,Pavg = R·Irms²; rating aktual OPEN,"selisih identitas numerik <0,001 mW",A3/F4,MODEL,hasil/load.csv
+load.csv#14,A3-D2,Rload_ohm=680 | Ron_ohm=2 | k=0.12,mW,Pavg = R·Irms²; rating aktual OPEN,"selisih identitas numerik <0,001 mW",A3/F4,MODEL,hasil/load.csv
+load.csv#15,A3-D2,Rload_ohm=680 | Ron_ohm=2 | k=0.18,mW,Pavg = R·Irms²; rating aktual OPEN,"selisih identitas numerik <0,001 mW",A3/F4,MODEL,hasil/load.csv
+load.csv#16,A3-D2,Rload_ohm=680 | Ron_ohm=10 | k=0.08,mW,Pavg = R·Irms²; rating aktual OPEN,"selisih identitas numerik <0,001 mW",A3/F4,MODEL,hasil/load.csv
+load.csv#17,A3-D2,Rload_ohm=680 | Ron_ohm=10 | k=0.12,mW,Pavg = R·Irms²; rating aktual OPEN,"selisih identitas numerik <0,001 mW",A3/F4,MODEL,hasil/load.csv
+load.csv#18,A3-D2,Rload_ohm=680 | Ron_ohm=10 | k=0.18,mW,Pavg = R·Irms²; rating aktual OPEN,"selisih identitas numerik <0,001 mW",A3/F4,MODEL,hasil/load.csv

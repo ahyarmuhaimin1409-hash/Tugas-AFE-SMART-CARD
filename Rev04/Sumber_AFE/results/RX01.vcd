@@ -1,0 +1,21 @@
+$timescale 1 ps $end
+$scope module afe_model $end
+$var wire 1 ! rx_data $end
+$upscope $end
+$enddefinitions $end
+#0
+0!
+#163017
+1!
+#9107029
+0!
+#11220706
+1!
+#23266695
+0!
+#25379681
+1!
+#37424584
+0!
+#39539424
+1!

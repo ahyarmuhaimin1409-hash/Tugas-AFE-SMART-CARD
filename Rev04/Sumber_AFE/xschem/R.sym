@@ -1,0 +1,14 @@
+v {xschem version=3.4.5 file_version=1.2}
+G {}
+K {type=primitive
+format="@name @pinlist @value"
+template="name=R1 value=10k"}
+V {}
+S {}
+E {}
+L 4 0 -30 0 -15 {}
+P 4 5 -5 -15 5 -15 5 15 -5 15 -5 -15 {}
+L 4 0 15 0 30 {}
+T {@value} 8 0 0 0 .25 .25 {}
+B 5 -2.5 -32.5 2.5 -27.5 {name=P dir=inout}
+B 5 -2.5 27.5 2.5 32.5 {name=M dir=inout}

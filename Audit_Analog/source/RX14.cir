@@ -1,0 +1,24 @@
+* RX14 | Educational AFE model
+Bdrive drive 0 V=1*(1-((u(time-8.7197640118e-06)-u(time-1.10197640118e-05))+(u(time-2.28790560472e-05)-u(time-2.51790560472e-05))+(u(time-3.70383480826e-05)-u(time-3.93383480826e-05))))*sin(2*pi*13.56meg*time+0*pi/180)
+Rdriver drive primary 25
+Creader primary pr 1.37759286328e-10
+Rreader pr pcoil 1
+Lreader pcoil 0 1u
+Ltag tcoil 0 1.5u
+Klink Lreader Ltag 0.12
+Rtag tcoil rf 5
+Ctune rf 0 9.18395242188e-11
+Rloss rf 0 10k
+Denv rf env Dsch
+.model Dsch D(Is=2u N=1.06 Rs=3 Cjo=2p)
+Rdis env 0 10k
+Cenv env 0 47p
+Bsense sense 0 V=min(v(env),0.25)+0*sin(2*pi*2meg*time)
+Brx rx 0 V=3.3*u(1*(v(sense)-0.4))
+.control
+set wr_singlescale
+set numdgt=10
+tran 5n 43u 0 2n
+wrdata RX14.dat v(rf) v(env) v(sense) v(rx)
+.endc
+.end

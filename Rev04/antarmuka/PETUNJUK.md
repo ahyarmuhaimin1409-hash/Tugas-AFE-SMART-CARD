@@ -1,0 +1,10 @@
+# Serah terima AFE untuk pengembangan RTL
+Ekstrak seluruh paket dengan struktur foldernya. Buka laporan bagian 12 dan lembar “Acuan RTL”. Folder ini menyediakan vektor untuk calon perancang R1 dan R2/R4.
+
+## Reproduksi di komputer
+1. Dengan Python 3 dan NumPy terpasang, jalankan `python cek.py` dari folder ini. Skrip membaca data asli dari ../Sumber_AFE/results/ dan menghasilkan delapan file .mem serta replay.csv. Seluruh waktu mengacu pada awal stimulus AFE.
+2. Untuk menjalankan contoh SystemVerilog, siapkan Icarus Verilog (iverilog dengan dukungan -g2012) dan vvp pada PATH, lalu jalankan `python run_sv.py`. Testbench membandingkan hasil dengan replay.csv dan menulis VCD per kasus. Tahap ini tersedia untuk dijalankan oleh tim. Hasil uji yang disertakan berasal dari replay Python.
+3. Setiap baris .mem adalah satu digit heksadesimal per 10 ns. Urutan bit [3:0] adalah RX_DATA, REQ, RESET_TX, GATE_AFE. Pada kasus RX, ketiga sinyal TX diisi 0. Pada kasus TX, RX_DATA diisi 1. Untuk membandingkan waktu absolut pada VCD testbench, gunakan indeks i sebagai acuan rekaman. Testbench menambahkan siklus inisialisasi dan waktu penyiapan masukan.
+4. Modul referensi memakai strobe start_word eksternal dan clock contoh 100 MHz. Satu slot dibulatkan menjadi 944 siklus, khusus untuk vektor empat simbol. Untuk frame penuh, R1 perlu mendapatkan awal frame, menjaga fase menggunakan clock sebenarnya, dan menguji SOF/EOF, parity serta CRC sesuai jenis frame. Empat simbol berasal dari stimulus yang berawal pada 4 µs.
+5. Untuk TX, REQ sudah memuat jendela Manchester dan subcarrier dari sumber perilaku. Modul hanya memeriksa fungsi blokir reset. Pada RTL tim, hubungkan hasil encoder/subcarrier R2 dan izin TX ke fungsi tersebut. Cocokkan TX_MOD sebelum driver dan gate setelah driver, lalu ukur waktu dari akhir RX ke awal modulasi. Referensi FD01/02 tersedia di arsip analog.
+6. Status GAGAL di replay.csv berarti spesimen fault melanggar kriteria. Testbench dinyatakan sesuai bila melaporkan penyimpangan yang diharapkan. Jumlah sampel berbeda pada grid 10 ns dan durasi integrasi pada waktu adaptif ngspice adalah dua pengukuran tersendiri.

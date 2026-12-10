@@ -1,0 +1,11 @@
+v {xschem version=3.4.5 file_version=1.2}
+G {}
+K {type=primitive
+format="@name @pinlist CTRL"
+template="name=Xctrl1"}
+V {}
+S {}
+E {}
+P 4 5 -60 -26 60 -26 60 26 -60 26 -60 -26 {}
+T {R2/R4 stimulus} -54 -7 0 0 .26 .26 {}
+B 5 57.5 -2.5 62.5 2.5 {name=GATE dir=out}

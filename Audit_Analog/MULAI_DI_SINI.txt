@@ -1,0 +1,13 @@
+Bukti pengerjaan dan reproduksi AFE
+Mulai dari Data_Verifikasi_AFE_dengan_Audit.xlsx, lembar Indeks bukti dan Uji ulang.
+Semua sumber, skema, data mentah serta berkas SHA256.txt dari Sumber_dan_Bukti_AFE.zip juga disertakan.
+
+Mengulang pemeriksaan
+Dari root paket pada Linux dengan Python 3, NumPy dan libngspice, jalankan
+  python verifikasi/ulang.py hasil_baru
+Gunakan nama direktori keluaran yang belum ada. Pemeriksaan rilis memakai ngspice 44.2.
+Setiap deck dijalankan di direktori kosong; skrip membaca dan membandingkan seluruh kolom .dat. Nilai YA berarti semua sampel numerik cocok tepat. Versi simulator atau platform yang berbeda dapat menghasilkan pembulatan berbeda. Log ada di verifikasi/hasil. Kolom SHA256 melacak identitas file sampai tingkat byte.
+
+Mengulang latihan digital
+Ekstrak arsip YEKVO Rev5 yang diberikan dalam tugas, masuk ke labs/python, lalu jalankan python -m unittest -v. Empat hasil uji contoh tersedia pada verifikasi/latihan_python.log.
+Untuk penilaian individual, reviewer dapat melakukan pengulangan tersendiri dan mencatat putusannya. Bagian Gate fisik disediakan untuk data pengukuran peserta.

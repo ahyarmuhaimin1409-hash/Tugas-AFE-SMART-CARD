@@ -1,0 +1,27 @@
+* RX22 | Educational AFE model
+Bdrive drive 0 V=(1-((u(time-4.46u)-u(time-6.76u))+(u(time-18.61929203539823u)-u(time-20.919292035398232u))+(u(time-32.77858407079646u)-u(time-35.07858407079646u))+(u(time-46.93787610619469u)-u(time-49.23787610619469u))))*sin(2*pi*13.56meg*time+180*pi/180)
+Rdriver drive primary 25
+Creader primary pr 1.37759286328e-10
+Rreader pr pcoil 1
+Lreader pcoil 0 1u
+Ltag tcoil 0 1.5u
+Klink Lreader Ltag 0.12
+Rtag tcoil rf 5
+Ctune rf 0 9.18395242188e-11
+Rloss rf 0 10k
+Denv rf env Dsch
+.model Dsch D(Is=2u N=1.06 Rs=3 Cjo=2p)
+Rdis env 0 10k
+Cenv env 0 100p
+Bsense sense 0 V=min(v(env),9)+0*sin(2*pi*2meg*time)
+Vlogic rail 0 3.3
+Srx rail rx sense 0 hcmp
+.model hcmp SW(Ron=1 Roff=1e9 Vt=0.4 Vh=0.08)
+Rout rx 0 100k
+.control
+set wr_singlescale
+set numdgt=10
+tran 5n 53.6576401179941u 0 2n
+wrdata wave.dat v(rf) v(env) v(sense) v(rx)
+.endc
+.end

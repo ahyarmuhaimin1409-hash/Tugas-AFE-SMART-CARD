@@ -1,0 +1,31 @@
+* TX03 | Educational AFE model
+Vsrc drive 0 sin(0 1 13.56meg)
+Rdriver drive primary 25
+Creader primary pr 1.37759286328e-10
+Rreader pr pcoil 1
+Lreader pcoil 0 1u
+Ltag tcoil 0 1.5u
+Klink Lreader Ltag 0.12
+Rtag tcoil rf 5
+Ctune rf 0 9.18395242188e-11
+Rloss rf 0 10k
+Denv rf env Dsch
+.model Dsch D(Is=2u N=1.06 Rs=3 Cjo=2p)
+Rdis env 0 10k
+Cenv env 0 47p
+Barm arm 0 V=u(time-4u)
+Bman man 0 V=u(time-4u)*u(4u+4.71976401179941e-06-time)+u(time-4u-1.4159292035398232e-05)
+Bsub sub 0 V=u(sin(2*pi*847500*(time-4u)+0.01))
+Breset reset 0 V=u(time-7u)*u(8u-time)+u(time-20u)
+Bref req 0 V=v(arm)*v(man)*v(sub)
+Bgate gate 0 V=v(req)
+Smod rf load gate 0 switchmod
+.model switchmod SW(Ron=2 Roff=1e9 Vt=0.5 Vh=0)
+Rload load 0 330
+.control
+set wr_singlescale
+set numdgt=10
+tran 5n 23u 0 2n
+wrdata TX03.dat v(req) v(reset) v(gate) v(rf) v(load) i(Lreader)
+.endc
+.end
