@@ -1,0 +1,27 @@
+* RX25 | Educational AFE model
+Bdrive drive 0 V=1*(1-((u(time-8.7197640118e-06)-u(time-1.07197640118e-05))+(u(time-2.28790560472e-05)-u(time-2.48790560472e-05))+(u(time-3.70383480826e-05)-u(time-3.90383480826e-05))))*sin(2*pi*13.56meg*time+0*pi/180)
+Rdriver drive primary 25
+Creader primary pr 1.37759286328e-10
+Rreader pr pcoil 1
+Lreader pcoil 0 1u
+Ltag tcoil 0 1.5u
+Klink Lreader Ltag 0.12
+Rtag tcoil rf 5
+Ctune rf 0 9.18395242188e-11
+Rloss rf 0 10k
+Denv rf env Dsch
+.model Dsch D(Is=2u N=1.06 Rs=3 Cjo=2p)
+Rdis env 0 4.7k
+Cenv env 0 33p
+Bsense sense 0 V=min(v(env),9)+0*sin(2*pi*2meg*time)
+Vlogic rail 0 3.3
+Srx rail rx sense 0 hcmp
+.model hcmp SW(Ron=1 Roff=1e9 Vt=0.8 Vh=0.2)
+Rout rx 0 100k
+.control
+set wr_singlescale
+set numdgt=10
+tran 5n 43u 0 2n
+wrdata RX25.dat v(rf) v(env) v(sense) v(rx)
+.endc
+.end

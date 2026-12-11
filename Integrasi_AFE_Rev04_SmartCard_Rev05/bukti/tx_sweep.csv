@@ -1,0 +1,5 @@
+ID,Mode,Beda_pertama_us,ON_saat_reset_us,Iload_puncak_mA,Pload_puncak_mW,Status
+TX01,nom,,0.0,9.683,30.941,LOLOS
+TX02,inv,0.0,0.0,9.34,28.79,GAGAL
+TX03,reset,7.5395,1.7643,9.653,30.749,GAGAL
+TX04,open,4.001,0.0,0.0,0.0,GAGAL

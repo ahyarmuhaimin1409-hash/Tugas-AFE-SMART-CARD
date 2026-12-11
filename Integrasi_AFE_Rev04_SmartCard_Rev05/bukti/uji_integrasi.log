@@ -1,0 +1,21 @@
+XT01 vs TX01 RMS (gate, RF, load), volts: [0.0, 0.0, 0.0]
+reply 1: last comparator rising edge to TX enable 1175 Fc cycles
+TX 04
+TX 00
+reply 2: last comparator rising edge to TX enable 1175 Fc cycles
+TX 04
+TX a2
+TX b3
+TX c4
+TX d1
+reply 3: last comparator rising edge to TX enable 1239 Fc cycles
+TX 08
+TX b6
+TX dd
+PASS three replies
+- arty_afe/tb_demo.sv:65: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 3ms; walltime 0.013 s; speed 188.720 ms/s
+- Verilator: cpu 0.014 s on 1 threads; alloced 65 MB
+
+[['REQA', 1172, 81.816224, np.float64(82.017343), np.float64(168.588), np.float64(168.634395), np.float64(86.818171), np.float64(1177.254), np.float64(5.254)], ['SEL', 1172, 185.651032, np.float64(185.851701), np.float64(272.443), np.float64(272.47704), np.float64(86.826008), np.float64(1177.361), np.float64(5.361)], ['SELECT9', 1236, 775.621534, np.float64(775.822138), np.float64(867.148), np.float64(867.19404), np.float64(91.572506), np.float64(1241.723), np.float64(5.723)]]

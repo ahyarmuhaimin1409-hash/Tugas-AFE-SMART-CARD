@@ -1,0 +1,12 @@
+v {xschem version=3.4.5 file_version=1.2}
+G {}
+K {type=primitive
+format="@name @pinlist CMP"
+template="name=Xcmp1"}
+V {}
+S {}
+E {}
+P 4 4 -40 -25 40 0 -40 25 -40 -25 {}
+T {0.4 V} -32 -8 0 0 .24 .24 {}
+B 5 -42.5 -2.5 -37.5 2.5 {name=IN dir=in}
+B 5 37.5 -2.5 42.5 2.5 {name=OUT dir=out}
