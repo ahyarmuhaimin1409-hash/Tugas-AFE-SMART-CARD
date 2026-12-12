@@ -1,0 +1,28 @@
+v {xschem version=3.4.5 file_version=1.2}
+G {}
+K {type=primitive
+format="@name @pinlist @value"
+template="name=X1 value=1k"
+}
+V {}
+S {}
+E {}
+L 4 -80 -20 -60 -20 {}
+L 4 -80 20 -60 20 {}
+L 4 0 -80 0 -50 {}
+L 4 0 50 0 80 {}
+L 4 60 0 80 0 {}
+L 4 -60 -50 60 -50 {}
+L 4 60 -50 60 50 {}
+L 4 60 50 -60 50 {}
+L 4 -60 50 -60 -50 {}
+B 5 -82.5 -22.5 -77.5 -17.5 {name=p1 dir=inout pinnumber=1}
+B 5 -82.5 17.5 -77.5 22.5 {name=p2 dir=inout pinnumber=2}
+B 5 -2.5 -82.5 2.5 -77.5 {name=p3 dir=inout pinnumber=3}
+B 5 -2.5 77.5 2.5 82.5 {name=p4 dir=inout pinnumber=4}
+B 5 77.5 -2.5 82.5 2.5 {name=p5 dir=inout pinnumber=5}
+T {U2  AND} -35 -42 0 0 0.23 0.23 {}
+T {A} -55 -27 0 0 0.23 0.23 {}
+T {B} -55 13 0 0 0.23 0.23 {}
+T {OUT} 18 -9 0 0 0.23 0.23 {}
+T {AND} -23 20 0 0 0.23 0.23 {}
