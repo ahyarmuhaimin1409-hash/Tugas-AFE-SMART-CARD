@@ -1,0 +1,53 @@
+[SOC-MON cyc=7] 8051 MOVX WR 0x8000 = 0x00
+[SOC-MON cyc=11] 8051 MOVX WR 0x8001 = 0x80
+[SOC-MON cyc=701] 8051 MOVX WR 0x8000 = 0x00
+[SOC-MON cyc=705] 8051 MOVX WR 0x8001 = 0x02
+[SOC-MON cyc=708] 8051 MOVX WR 0x8001 = 0x0c
+[SOC-MON cyc=711] 8051 MOVX WR 0x8001 = 0x80
+[SOC-MON cyc=769] 8051 MOVX WR 0x8000 = 0x21
+[SOC-MON cyc=787] 8051 MOVX RD 0x800f -> 0xa1
+[PASS] Real OC8051 Boot Complete at cyc=788! P1=0x5a, HW_ID=0xA1 verified!
+[SOC-MON cyc=2630] RX_EOF detected (rx_cnt=0, short=1, last_bit=0)
+[SOC-MON cyc=2734] 8051 MOVX RD 0x8004 -> 0x26
+[SOC-MON cyc=2897] 8051 MOVX WR 0x8005 = 0x04
+[SOC-MON cyc=2916] 8051 MOVX WR 0x8005 = 0x00
+[SOC-MON cyc=2976] 8051 MOVX WR 0x8000 = 0x23
+[SOC-MON cyc=2980] 8051 MOVX WR 0x8001 = 0x01 (TX_ARM! delta_from_EOF = 350 cycles)
+[PASS] SOC-SIM Reply #1 (Real 8051 Firmware ATQA): 04 00
+[SOC-MON cyc=6154] 8051 MOVX WR 0x8000 = 0x21
+[SOC-MON cyc=11497] RX_EOF detected (rx_cnt=2, short=0, last_bit=0)
+[SOC-MON cyc=11597] 8051 MOVX RD 0x8004 -> 0x93
+[SOC-MON cyc=11616] 8051 MOVX RD 0x8004 -> 0x20
+[SOC-MON cyc=11846] 8051 MOVX WR 0x8005 = 0x04
+[SOC-MON cyc=11865] 8051 MOVX WR 0x8005 = 0xa2
+[SOC-MON cyc=11884] 8051 MOVX WR 0x8005 = 0xb3
+[SOC-MON cyc=11903] 8051 MOVX WR 0x8005 = 0xc4
+[SOC-MON cyc=11922] 8051 MOVX WR 0x8005 = 0xd1
+[SOC-MON cyc=11982] 8051 MOVX WR 0x8000 = 0x23
+[SOC-MON cyc=11986] 8051 MOVX WR 0x8001 = 0x01 (TX_ARM! delta_from_EOF = 489 cycles)
+[PASS] SOC-SIM Reply #2 (Real 8051 Firmware UID+BCC): 04 a2 b3 c4 d1
+[SOC-MON cyc=18476] 8051 MOVX WR 0x8000 = 0x21
+[SOC-MON cyc=31089] RX_EOF detected (rx_cnt=9, short=0, last_bit=1)
+[SOC-MON cyc=31193] 8051 MOVX RD 0x8004 -> 0x93
+[SOC-MON cyc=31212] 8051 MOVX RD 0x8004 -> 0x70
+[SOC-MON cyc=31231] 8051 MOVX RD 0x8004 -> 0x04
+[SOC-MON cyc=31250] 8051 MOVX RD 0x8004 -> 0xa2
+[SOC-MON cyc=31269] 8051 MOVX RD 0x8004 -> 0xb3
+[SOC-MON cyc=31288] 8051 MOVX RD 0x8004 -> 0xc4
+[SOC-MON cyc=31307] 8051 MOVX RD 0x8004 -> 0xd1
+[SOC-MON cyc=31326] 8051 MOVX RD 0x8004 -> 0x2f
+[SOC-MON cyc=31345] 8051 MOVX RD 0x8004 -> 0x60
+[SOC-MON cyc=31479] 8051 MOVX WR 0x8001 = 0x10
+[SOC-MON cyc=31589] 8051 MOVX RD 0x800d -> 0x2f
+[SOC-MON cyc=31593] 8051 MOVX RD 0x800e -> 0x60
+[SOC-MON cyc=31843] 8051 MOVX WR 0x8005 = 0x08
+[SOC-MON cyc=31904] 8051 MOVX WR 0x8000 = 0x27
+[SOC-MON cyc=31908] 8051 MOVX WR 0x8001 = 0x01 (TX_ARM! delta_from_EOF = 819 cycles)
+[PASS] SOC-SIM Reply #3 (Real 8051 Firmware SAK+CRC_A): 08 b6 dd
+[SOC-MON cyc=35772] 8051 MOVX WR 0x8000 = 0x25
+[PASS] All SOC LED status flags asserted (hw_id_ok=1, rx_seen=1, crc_ok=1, tx_seen=1)
+=== ALL REAL OC8051 + FIRMWARE fw_picc_full.mem SOC-SIM TESTS PASSED ===
+- arty_afe/tb_afe_8051.sv:242: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 3ms; walltime 4.020 s; speed 661.250 us/s
+- Verilator: cpu 3.992 s on 1 threads; alloced 66 MB

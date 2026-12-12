@@ -1,0 +1,5 @@
+[PASS] R1 REQA Short Frame decoded: 0x26 (last_rx_bit=0)
+[PASS] R1 Standard Frame decoded: 0x93 0x20 (parity_err=0)
+[PASS] R1 Parity Fault detected cleanly (parity_errs=1)
+=== ALL R1 RX DECODER TESTS PASSED ===
+integrasi/FPGA/04_verification/tb/tb_r1_rx.sv:208: $finish called at 414563139 (1ps)

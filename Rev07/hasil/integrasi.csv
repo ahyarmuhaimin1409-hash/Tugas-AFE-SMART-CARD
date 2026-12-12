@@ -1,0 +1,61 @@
+case,frame,decoder,phase_ns,expected_edges,measured_edges,low08_us,analog_ok,data,eof,parity_errors,decoder_ok,both_ok
+nominal,REQA,R1_lama,0,14,14,1.8012,1,,EOF short=0 bits=8,0,0,0
+nominal,REQA,R1_lama,37,14,14,1.8012,1,,EOF short=0 bits=8,0,0,0
+nominal,REQA,R1_Rev05,0,14,14,1.8012,1,26,EOF short=1 bits=7,0,1,1
+nominal,REQA,R1_Rev05,37,14,14,1.8012,1,26,EOF short=1 bits=7,0,1,1
+nominal,SEL,R1_lama,0,32,32,1.8012,1,93 20,EOF short=0 bits=1,0,0,0
+nominal,SEL,R1_lama,37,32,32,1.8012,1,93 20,EOF short=0 bits=1,0,0,0
+nominal,SEL,R1_Rev05,0,32,32,1.8012,1,93 20,EOF short=0 bits=8,0,1,1
+nominal,SEL,R1_Rev05,37,32,32,1.8012,1,93 20,EOF short=0 bits=8,0,1,1
+nominal,SELECT9,R1_lama,0,128,128,1.8012,1,93 70 04 a2 b3 c4 d1 2f 60,EOF short=0 bits=1,0,0,0
+nominal,SELECT9,R1_lama,37,128,128,1.8012,1,93 70 04 a2 b3 c4 d1 2f 60,EOF short=0 bits=1,0,0,0
+nominal,SELECT9,R1_Rev05,0,128,128,1.8012,1,93 70 04 a2 b3 c4 d1 2f 60,EOF short=0 bits=8,0,1,1
+nominal,SELECT9,R1_Rev05,37,128,128,1.8012,1,93 70 04 a2 b3 c4 d1 2f 60,EOF short=0 bits=8,0,1,1
+lemah,REQA,R1_lama,0,14,14,1.9863,1,,EOF short=0 bits=8,0,0,0
+lemah,REQA,R1_lama,37,14,14,1.9863,1,,EOF short=0 bits=8,0,0,0
+lemah,REQA,R1_Rev05,0,14,14,1.9863,1,26,EOF short=1 bits=7,0,1,1
+lemah,REQA,R1_Rev05,37,14,14,1.9863,1,26,EOF short=1 bits=7,0,1,1
+lemah,SEL,R1_lama,0,32,32,1.9863,1,93 20,EOF short=0 bits=1,0,0,0
+lemah,SEL,R1_lama,37,32,32,1.9863,1,93 20,EOF short=0 bits=1,0,0,0
+lemah,SEL,R1_Rev05,0,32,32,1.9863,1,93 20,EOF short=0 bits=8,0,1,1
+lemah,SEL,R1_Rev05,37,32,32,1.9863,1,93 20,EOF short=0 bits=8,0,1,1
+lemah,SELECT9,R1_lama,0,128,128,1.9863,1,93 70 04 a2 b3 c4 d1 2f 60,EOF short=0 bits=1,0,0,0
+lemah,SELECT9,R1_lama,37,128,128,1.9863,1,93 70 04 a2 b3 c4 d1 2f 60,EOF short=0 bits=1,0,0,0
+lemah,SELECT9,R1_Rev05,0,128,128,1.9863,1,93 70 04 a2 b3 c4 d1 2f 60,EOF short=0 bits=8,0,1,1
+lemah,SELECT9,R1_Rev05,37,128,128,1.9863,1,93 70 04 a2 b3 c4 d1 2f 60,EOF short=0 bits=8,0,1,1
+detune,REQA,R1_lama,0,14,14,1.8445,1,,EOF short=0 bits=8,0,0,0
+detune,REQA,R1_lama,37,14,14,1.8445,1,,EOF short=0 bits=8,0,0,0
+detune,REQA,R1_Rev05,0,14,14,1.8445,1,26,EOF short=1 bits=7,0,1,1
+detune,REQA,R1_Rev05,37,14,14,1.8445,1,26,EOF short=1 bits=7,0,1,1
+detune,SEL,R1_lama,0,32,32,1.8445,1,93 20,EOF short=0 bits=1,0,0,0
+detune,SEL,R1_lama,37,32,32,1.8445,1,93 20,EOF short=0 bits=1,0,0,0
+detune,SEL,R1_Rev05,0,32,32,1.8445,1,93 20,EOF short=0 bits=8,0,1,1
+detune,SEL,R1_Rev05,37,32,32,1.8445,1,93 20,EOF short=0 bits=8,0,1,1
+detune,SELECT9,R1_lama,0,128,128,1.8445,1,93 70 04 a2 b3 c4 d1 2f 60,EOF short=0 bits=1,0,0,0
+detune,SELECT9,R1_lama,37,128,128,1.8445,1,93 70 04 a2 b3 c4 d1 2f 60,EOF short=0 bits=1,0,0,0
+detune,SELECT9,R1_Rev05,0,128,128,1.8445,1,93 70 04 a2 b3 c4 d1 2f 60,EOF short=0 bits=8,0,1,1
+detune,SELECT9,R1_Rev05,37,128,128,1.8445,1,93 70 04 a2 b3 c4 d1 2f 60,EOF short=0 bits=8,0,1,1
+kuat,REQA,R1_lama,0,14,14,1.6645,1,,EOF short=0 bits=8,0,0,0
+kuat,REQA,R1_lama,37,14,14,1.6645,1,,EOF short=0 bits=8,0,0,0
+kuat,REQA,R1_Rev05,0,14,14,1.6645,1,26,EOF short=1 bits=7,0,1,1
+kuat,REQA,R1_Rev05,37,14,14,1.6645,1,26,EOF short=1 bits=7,0,1,1
+kuat,SEL,R1_lama,0,32,32,1.6645,1,93 20,EOF short=0 bits=1,0,0,0
+kuat,SEL,R1_lama,37,32,32,1.6645,1,93 20,EOF short=0 bits=1,0,0,0
+kuat,SEL,R1_Rev05,0,32,32,1.6645,1,93 20,EOF short=0 bits=8,0,1,1
+kuat,SEL,R1_Rev05,37,32,32,1.6645,1,93 20,EOF short=0 bits=8,0,1,1
+kuat,SELECT9,R1_lama,0,128,128,1.6645,1,93 70 04 a2 b3 c4 d1 2f 60,EOF short=0 bits=1,0,0,0
+kuat,SELECT9,R1_lama,37,128,128,1.6645,1,93 70 04 a2 b3 c4 d1 2f 60,EOF short=0 bits=1,0,0,0
+kuat,SELECT9,R1_Rev05,0,128,128,1.6645,1,93 70 04 a2 b3 c4 d1 2f 60,EOF short=0 bits=8,0,1,1
+kuat,SELECT9,R1_Rev05,37,128,128,1.6645,1,93 70 04 a2 b3 c4 d1 2f 60,EOF short=0 bits=8,0,1,1
+probe,REQA,R1_lama,0,14,14,1.8194,1,,EOF short=0 bits=8,0,0,0
+probe,REQA,R1_lama,37,14,14,1.8194,1,,EOF short=0 bits=8,0,0,0
+probe,REQA,R1_Rev05,0,14,14,1.8194,1,26,EOF short=1 bits=7,0,1,1
+probe,REQA,R1_Rev05,37,14,14,1.8194,1,26,EOF short=1 bits=7,0,1,1
+probe,SEL,R1_lama,0,32,32,1.8194,1,93 20,EOF short=0 bits=1,0,0,0
+probe,SEL,R1_lama,37,32,32,1.8194,1,93 20,EOF short=0 bits=1,0,0,0
+probe,SEL,R1_Rev05,0,32,32,1.8194,1,93 20,EOF short=0 bits=8,0,1,1
+probe,SEL,R1_Rev05,37,32,32,1.8194,1,93 20,EOF short=0 bits=8,0,1,1
+probe,SELECT9,R1_lama,0,128,128,1.8194,1,93 70 04 a2 b3 c4 d1 2f 60,EOF short=0 bits=1,0,0,0
+probe,SELECT9,R1_lama,37,128,128,1.8194,1,93 70 04 a2 b3 c4 d1 2f 60,EOF short=0 bits=1,0,0,0
+probe,SELECT9,R1_Rev05,0,128,128,1.8194,1,93 70 04 a2 b3 c4 d1 2f 60,EOF short=0 bits=8,0,1,1
+probe,SELECT9,R1_Rev05,37,128,128,1.8194,1,93 70 04 a2 b3 c4 d1 2f 60,EOF short=0 bits=8,0,1,1

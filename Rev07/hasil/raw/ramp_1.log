@@ -1,0 +1,74 @@
+exit=0
+stderr Warning: can't find the initialization file spinit.
+stdout ******
+stdout ** ngspice-44.2 shared library
+stdout ** Creation Date: Sun Jan 12 08:19:15 UTC 2025
+stdout ******
+stdout ******
+stdout ** ngspice-44.2 : Circuit level simulation program
+stdout ** Compiled with KLU Direct Linear Solver
+stdout ** The U. C. Berkeley CAD Group
+stdout ** Copyright 1985-1994, Regents of the University of California.
+stdout ** Copyright 2001-2024, The ngspice team.
+stdout ** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+stdout ** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+stdout ** Creation Date: Sun Jan 12 08:19:15 UTC 2025
+stdout ******
+stdout Note: No compatibility mode selected!
+stdout Circuit: rev07 | picc 13.56 mhz - test bench and candidate discrete front-end
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout mask                                         1
+stdout drive                                        0
+stdout pri                                          0
+stdout pr                                           0
+stdout pcoil                                        0
+stdout tcoil                                        0
+stdout rf                                 1.73458e-32
+stdout mid                               -1.12341e-11
+stdout vdd                                          0
+stdout ref                                2.42387e-29
+stdout env                                1.39836e-28
+stdout vp                                 4.49973e-28
+stdout rx                                 2.87199e-32
+stdout xu1.diff                           4.25735e-28
+stdout xu1.dec                                      0
+stdout xu1.raw                                      0
+stdout xu1.dl                                       0
+stdout xu1.drv                                      0
+stdout ja4                                2.87199e-32
+stdout pad4                               2.87199e-32
+stdout pad2                                         0
+stdout ja2                                          0
+stdout pad3                                         0
+stdout ja3                                          0
+stdout xu2.raw                                      0
+stdout xu2.dl                                       0
+stdout xu2.drv                                      0
+stdout y                                            0
+stdout gate                                         0
+stdout load                              -5.13318e-28
+stdout drain                             -5.11777e-28
+stdout b.xu2.braw#branch                            0
+stdout b.xu1.bdiff#branch                           0
+stdout bdrive#branch                                0
+stdout bmask#branch                                 0
+stdout l1#branch                          3.46916e-33
+stdout lreader#branch                               0
+stdout e.xu2.ebuf#branch                            0
+stdout e.xu1.ebuf#branch                  9.57329e-34
+stdout e.xu1.eraw#branch                            0
+stdout ven#branch                                   0
+stdout vmod#branch                                  0
+stdout vdd#branch                        -6.38194e-32
+ Reference value :  6.06050e-06
+ Reference value :  1.34308e-05
+ Reference value :  2.04228e-05
+ Reference value :  2.78398e-05
+ Reference value :  3.55183e-05
+ Reference value :  4.42874e-05
+stdout No. of Data Rows : 47005

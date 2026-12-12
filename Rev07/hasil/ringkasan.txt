@@ -1,0 +1,21 @@
+OK   23/24 dan kontrol negatif 1 nF
+OK   3 jeda dan minimum 1,6 us
+OK   pin skematik
+OK   108 perbandingan AC
+OK   daya dan RMS R12
+OK   gate inhibit saat ramp
+OK   R1_lama 30 observasi sesuai pembanding
+OK   R1_Rev05 30 observasi sesuai pembanding
+OK   8051 ADV=0
+OK   beban Rev07 ADV=0
+     Selisih waktu beban dari target (siklus) [6.935, 6.695, 6.955]
+OK   8051 ADV=5
+OK   beban Rev07 ADV=5
+     Selisih waktu beban dari target (siklus) [1.936, 1.696, 1.956]
+OK   base 23/32 latihan 011010
+OK   repair 32/32 latihan 011010
+OK   empat pemeriksaan oracle
+OK   FDT model 20 sah + 12 gangguan
+OK   izin model 100 MHz
+OK   batas sensitivitas
+Selesai. Penerimaan hardware, FDT SoC dan pengesahan individual tetap terbuka.

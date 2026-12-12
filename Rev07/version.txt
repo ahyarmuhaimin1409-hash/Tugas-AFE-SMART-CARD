@@ -1,0 +1,5 @@
+Rev07 • 12 Desember 2026 • Linux x86_64
+Python 3.12.16, NumPy 2.3.5 (gunakan NumPy 2.x)
+libngspice.so.0 44.2, Icarus Verilog dan vvp 12.0, Verilator 5.032, Bash, GNU make, g++ dengan coroutine
+Vivado tidak tersedia. Uji GUI Xschem, sintesis, pengukuran board, PCB dan RF belum dijalankan.
+Reproduksi pada direktori bersih menjalankan tahapan independen secara paralel. uji.sh menyusunnya berurutan untuk pengguna. Log kompilasi memakai <Rev07> dan <TOOLS> sebagai pengganti lokasi lokal.

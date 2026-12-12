@@ -1,0 +1,9 @@
+Perbandingan pin dari .sch dengan sim/afe06.cir, nominal. Parser label lokal, tanpa GUI Xschem.
+RF RMS beda (V) 0.0003369680806321517
+ENV RMS beda (V) 0.0001587502367029568
+VP RMS beda (V) 1.8935984319888324e-05
+GATE RMS beda (V) 6.112397597336762e-05
+  selisih waktu tepi maksimum (ns) 0.15488381040760277
+PAD4 RMS beda (V) 7.373031789994432e-09
+  selisih waktu tepi maksimum (ns) 0.17652379441195748
+OK

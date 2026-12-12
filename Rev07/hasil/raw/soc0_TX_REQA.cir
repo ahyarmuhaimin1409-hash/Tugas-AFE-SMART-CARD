@@ -1,0 +1,102 @@
+Rev07 | PICC 13.56 MHz - test bench and candidate discrete front-end
+* All voltages relative to 0. Run ngspice -b afe07.cir in sim/.
+* Model parameters for sweeps. Real hardware must be measured.
+.param a=1 kk=0.12 ct=87.6p stray=1p ce=33p rd=4700 vcc=3.3 gap=2u
+.param v_os=0 td1=5n cic=6p scalej=1 cgate=12.5p ronfit=0.12
+.param enable=1 rtop=47k rbot=10k rfeed=470k fc=13.56meg fsub=847500
+* Reader fixture inherited from Rev05. Three ASK pauses; no protocol frame.
+Bmask mask 0 V=1
+Bdrive drive 0 V=a*v(mask)*sin(2*pi*fc*(time+160.449893000u))
+Rdrv drive pri 25
+Creader pri pr 137.759286328p
+Rreader pr pcoil 1
+Lreader pcoil 0 1u
+L1 tcoil 0 1.5u
+Klink Lreader L1 {kk}
+Rcoil tcoil rf 5
+* Card. Rloss is an equivalent parallel loss as in Rev05.
+C1 rf 0 {ct}
+Cstray rf 0 {stray}
+Rloss rf 0 10k
+D4 rf mid dz
+D5 0 mid dz
+R14 vdd ref 680k
+Vdd vdd 0 {vcc}
+C5 vdd 0 100n
+C6 vdd 0 100n
+C7 vdd 0 1u
+* Detector, attenuation, clamp, hysteresis and reference.
+D1 rf env d70
+R1 env 0 {rd}
+C2 env 0 {ce}
+R2 env vp 10k
+R3 vp 0 4.7k
+D3a 0 vp d54
+D3b vp vdd d54
+Cin vp 0 {cic}
+R4 rx vp {rfeed}
+R5 env ref {rtop}
+R6 ref 0 {rbot}
+C3 ref 0 1n
+XU1 vp ref vdd 0 rx comp
+R7 rx ja4 100
+* Arty JA 200 ohm onboard, lumped stub and pin estimates, links closed.
+Cja ja4 0 7p
+Rarty4 ja4 pad4 200
+Cpad pad4 0 8p
+Rarty2 pad2 ja2 200
+Rarty3 pad3 ja3 200
+Cen ja2 0 8p
+Cmod ja3 0 8p
+* Independent TX bench. Half-cycle subcarrier, window interrupted by EN.
+Vmod pad3 0 PWL(0 0 8.000000000u 0.0 8.003000000u 3.3 8.589888000u 3.3 8.592888000u 0.0 9.179776000u 0.0 9.182776000u 3.3 9.769664000u 3.3 9.772664000u 0.0 10.359552000u 0.0 10.362552000u 3.3 10.949440000u 3.3 10.952440000u 0.0 11.539328000u 0.0 11.542328000u 3.3 12.129216000u 3.3 12.132216000u 0.0 22.157312000u 0.0 22.160312000u 3.3 22.747200000u 3.3 22.750200000u 0.0 23.337088000u 0.0 23.340088000u 3.3 23.926976000u 3.3 23.929976000u 0.0 24.516864000u 0.0 24.519864000u 3.3 25.106752000u 3.3 25.109752000u 0.0 25.696640000u 0.0 25.699640000u 3.3 26.286528000u 3.3 26.289528000u 0.0 31.595520000u 0.0 31.598520000u 3.3 32.185408000u 3.3 32.188408000u 0.0 32.775296000u 0.0 32.778296000u 3.3 33.365184000u 3.3 33.368184000u 0.0 33.955072000u 0.0 33.958072000u 3.3 34.544960000u 3.3 34.547960000u 0.0 35.134848000u 0.0 35.137848000u 3.3 35.724736000u 3.3 35.727736000u 0.0)
+Ven pad2 0 PWL(0 0 8.000000000u 0.0 8.003000000u 3.3)
+R8 ja2 0 10k
+R9 ja3 0 10k
+XU2 ja2 ja3 vdd 0 y and2
+R10 y gate 180
+R11 gate 0 47k
+* Positive half-wave load. D2 blocks direct forward body-diode conduction on negative RF.
+D2 rf load d70
+R12 load drain 330
+R13 drain 0 100k
+MQ1 drain gate 0 0 qfit W=1u L=1u
+Cgs gate 0 {cgate}
+Cgd gate drain 1.6p
+Cds drain 0 1.3p
+Dbody 0 drain db
+* Surrogates, NOT vendor models. Q1 is DMN26D0UT (nominal fit).
+.model qfit nmos(level=1 vto=0.8 kp={ronfit} lambda=0.01 rd=0.35 rs=0.35)
+* Generic RF clamp, model assumption only. No device selected.
+.model dz D(is=1n N=1.4 Rs=2 cjo=1p BV=5.1 IBV=1m)
+.model db d(is=1n n=1.4 rs=1)
+.model d70 d(is=8n n=1.08 rs=22 cjo={1.7p*scalej} vj=0.45 m=0.45 bv=70 ibv=10u)
+.model d54 d(is=130n n=1.06 rs=3 cjo={10p*scalej} vj=0.45 m=0.45 bv=30 ibv=10u)
+* U1 surrogate with delayed decision, push-pull and finite output resistance.
+.subckt comp p m supply g out
+* TLV3501 substitute, pin 6 tied to ground (enabled). Internal +/-3 mV.
+Bdiff diff g V=v(p,m)-v_os
+Sdecision supply dec diff g hcmp
+.model hcmp SW(Ron=1 Roff=1e10 Vt=0 Vh=0.003)
+Rdec dec g 100k
+Eraw raw g dec g 1
+Tlag raw g dl g z0=50 td={td1}
+Rterm dl g 50
+Ebuf drv g dl g 1
+Rout drv out 30
+.ends comp
+.subckt and2 a b supply g out
+Braw raw g V=v(supply,g)*(0.5+0.5*tanh((v(a,g)-0.5*v(supply,g))/0.35))*(0.5+0.5*tanh((v(b,g)-0.5*v(supply,g))/0.35))
+Tlag raw g dl g z0=50 td=4n
+Rterm dl g 50
+Ebuf drv g dl g 1
+Rout drv out 20
+.ends and2
+.options reltol=0.0003 method=gear maxord=2
+.control
+set wr_singlescale
+set numdgt=10
+tran 2n 36u 0 1n
+wrdata wave.dat v(ja2) v(ja3) v(gate) v(load) v(drain)
+.endc
+.end

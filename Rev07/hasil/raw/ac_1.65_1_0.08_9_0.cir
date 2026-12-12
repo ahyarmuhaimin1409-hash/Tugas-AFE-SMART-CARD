@@ -1,0 +1,18 @@
+* AC01 | Educational AFE model
+Vac drive 0 ac 1
+Rdriver drive primary 25
+Creader primary pr 1.37759286328e-10
+Rreader pr pcoil 1
+Lreader pcoil 0 1u
+Ltag tcoil 0 1.65u
+Klink Lreader Ltag 0.08
+Rtag tcoil rf 9
+Ctune rf 0 91.8395242188p
+Rloss rf 0 10k
+.control
+set wr_singlescale
+set numdgt=10
+ac lin 801 8meg 18meg
+wrdata wave.dat vm(rf)
+.endc
+.end

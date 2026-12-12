@@ -1,0 +1,220 @@
+exit=0
+stderr Warning: can't find the initialization file spinit.
+stdout ******
+stdout ** ngspice-44.2 shared library
+stdout ** Creation Date: Sun Jan 12 08:19:15 UTC 2025
+stdout ******
+stdout ******
+stdout ** ngspice-44.2 : Circuit level simulation program
+stdout ** Compiled with KLU Direct Linear Solver
+stdout ** The U. C. Berkeley CAD Group
+stdout ** Copyright 1985-1994, Regents of the University of California.
+stdout ** Copyright 2001-2024, The ngspice team.
+stdout ** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+stdout ** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+stdout ** Creation Date: Sun Jan 12 08:19:15 UTC 2025
+stdout ******
+stdout Note: No compatibility mode selected!
+stdout Circuit: rev07 | picc 13.56 mhz - test bench and candidate discrete front-end
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout mask                                         1
+stdout drive                                        0
+stdout pri                                          0
+stdout pr                                           0
+stdout pcoil                                        0
+stdout tcoil                              1.69407e-21
+stdout rf                                 4.00198e-09
+stdout mid                                1.98971e-09
+stdout vdd                                        3.3
+stdout ref                                  0.0400468
+stdout env                                 0.00294626
+stdout vp                                  0.00132917
+stdout rx                                 3.30824e-05
+stdout xu1.diff                            -0.0387176
+stdout xu1.dec                            3.29997e-05
+stdout xu1.raw                            3.29997e-05
+stdout xu1.dl                             3.29997e-05
+stdout xu1.drv                            3.29997e-05
+stdout ja4                                3.30824e-05
+stdout pad4                               3.30824e-05
+stdout pad2                                         0
+stdout ja2                                          0
+stdout pad3                                         0
+stdout ja3                                          0
+stdout xu2.raw                            2.13251e-08
+stdout xu2.dl                             2.13251e-08
+stdout xu2.drv                            2.13251e-08
+stdout y                                  2.13161e-08
+stdout gate                               2.12347e-08
+stdout load                                1.1148e-10
+stdout drain                              1.11112e-10
+stdout b.xu2.braw#branch                 -4.26502e-10
+stdout b.xu1.bdiff#branch                           0
+stdout bdrive#branch                                0
+stdout bmask#branch                                 0
+stdout l1#branch                          8.00396e-10
+stdout lreader#branch                               0
+stdout e.xu2.ebuf#branch                 -4.51803e-13
+stdout e.xu1.ebuf#branch                  2.75763e-09
+stdout e.xu1.eraw#branch                 -6.59993e-07
+stdout ven#branch                                   0
+stdout vmod#branch                                  0
+stdout vdd#branch                        -4.92438e-06
+ Reference value :  1.62390e-06
+ Reference value :  6.87708e-06
+ Reference value :  1.24104e-05
+ Reference value :  1.97291e-05
+ Reference value :  2.68588e-05
+ Reference value :  3.41268e-05
+ Reference value :  3.80293e-05
+ Reference value :  4.23258e-05
+ Reference value :  4.93385e-05
+ Reference value :  5.52038e-05
+ Reference value :  6.23108e-05
+ Reference value :  6.89715e-05
+ Reference value :  7.61540e-05
+ Reference value :  8.28002e-05
+ Reference value :  8.77040e-05
+ Reference value :  9.47489e-05
+ Reference value :  1.01383e-04
+ Reference value :  1.06373e-04
+ Reference value :  1.11222e-04
+ Reference value :  1.15725e-04
+ Reference value :  1.20419e-04
+ Reference value :  1.24772e-04
+ Reference value :  1.29517e-04
+ Reference value :  1.34525e-04
+ Reference value :  1.41302e-04
+ Reference value :  1.48077e-04
+ Reference value :  1.53714e-04
+ Reference value :  1.58449e-04
+ Reference value :  1.63372e-04
+ Reference value :  1.67985e-04
+ Reference value :  1.71553e-04
+ Reference value :  1.76219e-04
+ Reference value :  1.80853e-04
+ Reference value :  1.85844e-04
+ Reference value :  1.90579e-04
+ Reference value :  1.95809e-04
+ Reference value :  2.00472e-04
+ Reference value :  2.04898e-04
+ Reference value :  2.09407e-04
+ Reference value :  2.14307e-04
+ Reference value :  2.19022e-04
+ Reference value :  2.23612e-04
+ Reference value :  2.28494e-04
+ Reference value :  2.33416e-04
+ Reference value :  2.38399e-04
+ Reference value :  2.42867e-04
+ Reference value :  2.47279e-04
+ Reference value :  2.52080e-04
+ Reference value :  2.56126e-04
+ Reference value :  2.60945e-04
+ Reference value :  2.65578e-04
+ Reference value :  2.70521e-04
+ Reference value :  2.75191e-04
+ Reference value :  2.79455e-04
+ Reference value :  2.84004e-04
+ Reference value :  2.88593e-04
+ Reference value :  2.92879e-04
+ Reference value :  2.97093e-04
+ Reference value :  3.01078e-04
+ Reference value :  3.05531e-04
+ Reference value :  3.09802e-04
+ Reference value :  3.14156e-04
+ Reference value :  3.18506e-04
+ Reference value :  3.22537e-04
+ Reference value :  3.26961e-04
+ Reference value :  3.31507e-04
+ Reference value :  3.35896e-04
+ Reference value :  3.40330e-04
+ Reference value :  3.44811e-04
+ Reference value :  3.49256e-04
+ Reference value :  3.53781e-04
+ Reference value :  3.58495e-04
+ Reference value :  3.62646e-04
+ Reference value :  3.66460e-04
+ Reference value :  3.71309e-04
+ Reference value :  3.76053e-04
+ Reference value :  3.80680e-04
+ Reference value :  3.85646e-04
+ Reference value :  3.90223e-04
+ Reference value :  3.95380e-04
+ Reference value :  4.02458e-04
+ Reference value :  4.07373e-04
+ Reference value :  4.14241e-04
+ Reference value :  4.21140e-04
+ Reference value :  4.28347e-04
+ Reference value :  4.35033e-04
+ Reference value :  4.42100e-04
+ Reference value :  4.48688e-04
+ Reference value :  4.55520e-04
+ Reference value :  4.60302e-04
+ Reference value :  4.66660e-04
+ Reference value :  4.73432e-04
+ Reference value :  4.80639e-04
+ Reference value :  4.87760e-04
+ Reference value :  4.94715e-04
+ Reference value :  5.01880e-04
+ Reference value :  5.08827e-04
+ Reference value :  5.15873e-04
+ Reference value :  5.20176e-04
+ Reference value :  5.24791e-04
+ Reference value :  5.29533e-04
+ Reference value :  5.33658e-04
+ Reference value :  5.37972e-04
+ Reference value :  5.42555e-04
+ Reference value :  5.47512e-04
+ Reference value :  5.52176e-04
+ Reference value :  5.56325e-04
+ Reference value :  5.60747e-04
+ Reference value :  5.65086e-04
+ Reference value :  5.68907e-04
+ Reference value :  5.72998e-04
+ Reference value :  5.77478e-04
+ Reference value :  5.81512e-04
+ Reference value :  5.86198e-04
+ Reference value :  5.90757e-04
+ Reference value :  5.95115e-04
+ Reference value :  5.99704e-04
+ Reference value :  6.04455e-04
+ Reference value :  6.09163e-04
+ Reference value :  6.13975e-04
+ Reference value :  6.18819e-04
+ Reference value :  6.22904e-04
+ Reference value :  6.27325e-04
+ Reference value :  6.31180e-04
+ Reference value :  6.35802e-04
+ Reference value :  6.40430e-04
+ Reference value :  6.46477e-04
+ Reference value :  6.53055e-04
+ Reference value :  6.59404e-04
+ Reference value :  6.66243e-04
+ Reference value :  6.72636e-04
+ Reference value :  6.78889e-04
+ Reference value :  6.84063e-04
+ Reference value :  6.90534e-04
+ Reference value :  6.96344e-04
+ Reference value :  7.01214e-04
+ Reference value :  7.05623e-04
+ Reference value :  7.09516e-04
+ Reference value :  7.13965e-04
+ Reference value :  7.18158e-04
+ Reference value :  7.22031e-04
+ Reference value :  7.26281e-04
+ Reference value :  7.30255e-04
+ Reference value :  7.32666e-04
+ Reference value :  7.36600e-04
+ Reference value :  7.40129e-04
+ Reference value :  7.44536e-04
+ Reference value :  7.49650e-04
+ Reference value :  7.54690e-04
+ Reference value :  7.61377e-04
+ Reference value :  7.68494e-04
+ Reference value :  7.76005e-04
+stdout No. of Data Rows : 820914

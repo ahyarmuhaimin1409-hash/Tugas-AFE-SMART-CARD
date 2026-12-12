@@ -1,0 +1,10 @@
+02_rtl/r1_rx/rx_decoder.sv
+02_rtl/r2_tx/tx_encoder.sv
+02_rtl/r2_tx/tx_r2_wrapper.sv
+02_rtl/r3_fifo_crc/crc_a.sv
+02_rtl/r3_fifo_crc/fifo_sync.sv
+02_rtl/r4_fdt_soc/fdt_timer.sv
+02_rtl/r4_fdt_soc/coproc_bridge.sv
+02_rtl/r4_fdt_soc/picc_coproc_top.sv
+02_rtl/r4_fdt_soc/fpga_fsm_host.sv
+arty_afe/afe_demo_core.sv

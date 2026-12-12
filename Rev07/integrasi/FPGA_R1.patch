@@ -1,0 +1,118 @@
+--- a/02_rtl/r1_rx/rx_decoder.sv
++++ b/02_rtl/r1_rx/rx_decoder.sv
+@@ -104,7 +104,8 @@
+     logic [7:0]  shift_reg;
+     logic [3:0]  bit_idx;       // 0..7 = data, 8 = parity
+     logic [5:0]  byte_cnt;
+-    logic        prev_bit;
++    logic        pending_valid; // Newest symbol may still be the EOF zero.
++    logic        prev_bit;      // Value of that symbol, also used by Miller decoding.
+     logic        cur_last_bit;
+     logic [15:0] rx_crc_reg;
+ 
+@@ -119,6 +120,7 @@
+             shift_reg        <= 8'h00;
+             bit_idx          <= 4'd0;
+             byte_cnt         <= 6'd0;
++            pending_valid    <= 1'b0;
+             prev_bit         <= 1'b0;
+             cur_last_bit     <= 1'b0;
+             rx_crc_reg       <= CRC_A_INIT;
+@@ -145,6 +147,8 @@
+                     bit_idx     <= 4'd0;
+                     byte_cnt    <= 6'd0;
+                     shift_reg   <= 8'h00;
++                    pending_valid <= 1'b0;
++                    cur_last_bit <= 1'b0;
+                     prev_bit    <= 1'b0;
+                     rx_crc_reg  <= CRC_A_INIT;
+                     if (rx_en && rx_falling) begin
+@@ -181,42 +185,27 @@
+                         h1_samples  <= 3'b111;
+                         h2_samples  <= 3'b111;
+ 
+-                        if (h2_low) begin
+-                            // Sequence X -> bit '1'
+-                            prev_bit     <= 1'b1;
+-                            cur_last_bit <= 1'b1;
+-                            if (bit_idx < 4'd8) begin
+-                                shift_reg <= {1'b1, shift_reg[7:1]}; // LSB-first
+-                                bit_idx   <= bit_idx + 1'b1;
+-                            end else begin
+-                                // 9th bit = Odd parity
+-                                if ((^shift_reg ^ 1'b1) != 1'b1) begin
+-                                    parity_err_pulse <= 1'b1;
++                        if (h2_low || h1_low || prev_bit) begin
++                            // Another encoded bit confirms the preceding one was payload/parity.
++                            pending_valid <= 1'b1;
++                            prev_bit <= h2_low;
++                            if (pending_valid) begin
++                                cur_last_bit <= prev_bit;
++                                if (bit_idx < 4'd8) begin
++                                    shift_reg <= {prev_bit, shift_reg[7:1]};
++                                    bit_idx <= bit_idx + 1'b1;
++                                end else begin
++                                    if ((^shift_reg ^ prev_bit) != 1'b1)
++                                        parity_err_pulse <= 1'b1;
++                                    fifo_wr_en <= 1'b1;
++                                    fifo_wdata <= shift_reg;
++                                    rx_crc_reg <= crc16_a_step(rx_crc_reg, shift_reg);
++                                    bit_idx <= 4'd0;
++                                    byte_cnt <= byte_cnt + 1'b1;
+                                 end
+-                                fifo_wr_en <= 1'b1;
+-                                fifo_wdata <= shift_reg;
+-                                rx_crc_reg <= crc16_a_step(rx_crc_reg, shift_reg);
+-                                bit_idx    <= 4'd0;
+-                                byte_cnt   <= byte_cnt + 1'b1;
+-                            end
+-                        end else if (h1_low || prev_bit) begin
+-                            // Sequence Z (h1_low) OR Sequence Y after '1' (prev_bit==1) -> bit '0'
+-                            prev_bit     <= 1'b0;
+-                            cur_last_bit <= 1'b0;
+-                            if (bit_idx < 4'd8) begin
+-                                shift_reg <= {1'b0, shift_reg[7:1]}; // LSB-first
+-                                bit_idx   <= bit_idx + 1'b1;
+-                            end else begin
+-                                // 9th bit = Odd parity
+-                                if ((^shift_reg ^ 1'b0) != 1'b1) begin
+-                                    parity_err_pulse <= 1'b1;
+-                                end
+-                                fifo_wr_en <= 1'b1;
+-                                fifo_wdata <= shift_reg;
+-                                rx_crc_reg <= crc16_a_step(rx_crc_reg, shift_reg);
+-                                bit_idx    <= 4'd0;
+-                                byte_cnt   <= byte_cnt + 1'b1;
+                             end
++                        end else if (!pending_valid) begin
++                            state <= ST_IDLE; // Idle following an isolated start pulse.
+                         end else begin
+                             // Sequence Y after '0' (h1_low==0, h2_low==0, prev_bit==0) -> EoF
+                             if (byte_cnt == 6'd0 && bit_idx == 4'd7) begin
+--- a/04_verification/tb/tb_r1_rx.sv
++++ b/04_verification/tb/tb_r1_rx.sv
+@@ -108,13 +108,8 @@
+     endtask
+ 
+     task automatic send_eof();
+-        if (prev_pcd_bit == 1'b1) begin
+-            // Sequence Y for bit=0? No, after '1', a '0' is Y, then EoF is another Y
+-            // Wait: if last bit was '1', EoF is 1 bit of Y (no pause) followed by idle
+-            send_seq_y();
+-        end else begin
+-            send_seq_y();
+-        end
++        send_mm_bit(1'b0);
++        send_seq_y();
+         repeat (20) @(posedge clk);
+     endtask
+ 
+@@ -175,7 +170,7 @@
+ 
+         wait (rx_done_seen);
+         @(posedge clk);
+-        if (rx_cnt !== 2 || rx_buf[0] !== 8'h93 || rx_buf[1] !== 8'h20 || parity_errs !== 0 || rx_is_short) begin
++        if (rx_cnt !== 2 || rx_buf[0] !== 8'h93 || rx_buf[1] !== 8'h20 || parity_errs !== 0 || rx_is_short || rx_last_bits !== 8 || last_rx_bit !== 0) begin
+             $display("[FAIL] Standard Frame expected 93 20 (par_err=0), got cnt=%0d %02h %02h par_err=%0d",
+                      rx_cnt, rx_buf[0], rx_buf[1], parity_errs);
+             errors++;

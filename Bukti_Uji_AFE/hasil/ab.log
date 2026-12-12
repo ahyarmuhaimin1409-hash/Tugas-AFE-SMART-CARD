@@ -1,0 +1,80 @@
+PAD4 min max, t_end 3.299442724e-05 3.299078573 0.000107835
+edges vs expected 14 14 initial True
+Rev06 nominal REQA 0 tim 1.8907  EOF short=0 bits=8 0 0
+Rev06 nominal REQA 37 tim 1.8907  EOF short=0 bits=8 0 0
+Rev06 nominal REQA 0 integrasi 1.8907 26 EOF short=1 bits=7 0 1
+Rev06 nominal REQA 37 integrasi 1.8907 26 EOF short=1 bits=7 0 1
+PAD4 min max, t_end 3.299442724e-05 3.299078575 0.00021167
+edges vs expected 32 32 initial True
+Rev06 nominal SEL 0 tim 1.8923 93 20 EOF short=0 bits=1 0 0
+Rev06 nominal SEL 37 tim 1.8923 93 20 EOF short=0 bits=1 0 0
+Rev06 nominal SEL 0 integrasi 1.8923 93 20 EOF short=0 bits=8 0 1
+Rev06 nominal SEL 37 integrasi 1.8923 93 20 EOF short=0 bits=8 0 1
+PAD4 min max, t_end 3.299442724e-05 3.299078575 0.00080636
+edges vs expected 128 128 initial True
+Rev06 nominal SELECT9 0 tim 1.8923 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=1 0 0
+Rev06 nominal SELECT9 37 tim 1.8923 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=1 0 0
+Rev06 nominal SELECT9 0 integrasi 1.8923 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=8 0 1
+Rev06 nominal SELECT9 37 integrasi 1.8923 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=8 0 1
+PAD4 min max, t_end 3.288991524e-05 8.032051051e-05 0.000107835
+edges vs expected 0 14 initial False
+Rev04 nominal REQA 0 tim 2.113  EOF short=0 bits=8 0 0
+Rev04 nominal REQA 37 tim 2.113  EOF short=0 bits=8 0 0
+Rev04 nominal REQA 0 integrasi 2.113 26 EOF short=1 bits=7 0 1
+Rev04 nominal REQA 37 integrasi 2.113 26 EOF short=1 bits=7 0 1
+Rev04 nominal SEL 0 tim 2.112 93 20 EOF short=0 bits=1 0 0
+Rev04 nominal SEL 37 tim 2.112 93 20 EOF short=0 bits=1 0 0
+Rev04 nominal SEL 0 integrasi 2.112 93 20 EOF short=0 bits=8 0 1
+Rev04 nominal SEL 37 integrasi 2.112 93 20 EOF short=0 bits=8 0 1
+Rev04 nominal SELECT9 0 tim 2.112 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=1 0 0
+Rev04 nominal SELECT9 37 tim 2.112 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=1 0 0
+Rev04 nominal SELECT9 0 integrasi 2.112 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=8 0 1
+Rev04 nominal SELECT9 37 integrasi 2.112 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=8 0 1
+Rev04 jeda2.0 REQA 0 tim 1.817  EOF short=0 bits=8 0 0
+Rev04 jeda2.0 REQA 37 tim 1.817  EOF short=0 bits=8 0 0
+Rev04 jeda2.0 REQA 0 integrasi 1.817 26 EOF short=1 bits=7 0 1
+Rev04 jeda2.0 REQA 37 integrasi 1.817 26 EOF short=1 bits=7 0 1
+Rev04 jeda2.0 SEL 0 tim 1.817 93 20 EOF short=0 bits=1 0 0
+Rev04 jeda2.0 SEL 37 tim 1.817 93 20 EOF short=0 bits=1 0 0
+Rev04 jeda2.0 SEL 0 integrasi 1.817 93 20 EOF short=0 bits=8 0 1
+Rev04 jeda2.0 SEL 37 integrasi 1.817 93 20 EOF short=0 bits=8 0 1
+Rev04 jeda2.0 SELECT9 0 tim 1.817 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=1 0 0
+Rev04 jeda2.0 SELECT9 37 tim 1.817 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=1 0 0
+Rev04 jeda2.0 SELECT9 0 integrasi 1.817 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=8 0 1
+Rev04 jeda2.0 SELECT9 37 integrasi 1.817 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=8 0 1
+Rev04 jeda2.0_drive0.55 REQA 0 tim 2.034  EOF short=0 bits=8 0 0
+Rev04 jeda2.0_drive0.55 REQA 37 tim 2.034  EOF short=0 bits=8 0 0
+Rev04 jeda2.0_drive0.55 REQA 0 integrasi 2.034 26 EOF short=1 bits=7 0 1
+Rev04 jeda2.0_drive0.55 REQA 37 integrasi 2.034 26 EOF short=1 bits=7 0 1
+Rev04 jeda2.0_drive0.55 SEL 0 tim 2.034 93 20 EOF short=0 bits=1 0 0
+Rev04 jeda2.0_drive0.55 SEL 37 tim 2.034 93 20 EOF short=0 bits=1 0 0
+Rev04 jeda2.0_drive0.55 SEL 0 integrasi 2.034 93 20 EOF short=0 bits=8 0 1
+Rev04 jeda2.0_drive0.55 SEL 37 integrasi 2.034 93 20 EOF short=0 bits=8 0 1
+Rev04 jeda2.0_drive0.55 SELECT9 0 tim 2.034 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=1 0 0
+Rev04 jeda2.0_drive0.55 SELECT9 37 tim 2.034 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=1 0 0
+Rev04 jeda2.0_drive0.55 SELECT9 0 integrasi 2.034 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=8 0 1
+Rev04 jeda2.0_drive0.55 SELECT9 37 integrasi 2.034 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=8 0 1
+Rev04 jeda2.0_noise0.10 REQA 0 tim 1.802  EOF short=0 bits=8 0 0
+Rev04 jeda2.0_noise0.10 REQA 37 tim 1.802  EOF short=0 bits=8 0 0
+Rev04 jeda2.0_noise0.10 REQA 0 integrasi 1.802 26 EOF short=1 bits=7 0 1
+Rev04 jeda2.0_noise0.10 REQA 37 integrasi 1.802 26 EOF short=1 bits=7 0 1
+Rev04 jeda2.0_noise0.10 SEL 0 tim 1.802 93 20 EOF short=0 bits=1 0 0
+Rev04 jeda2.0_noise0.10 SEL 37 tim 1.802 93 20 EOF short=0 bits=1 0 0
+Rev04 jeda2.0_noise0.10 SEL 0 integrasi 1.802 93 20 EOF short=0 bits=8 0 1
+Rev04 jeda2.0_noise0.10 SEL 37 integrasi 1.802 93 20 EOF short=0 bits=8 0 1
+Rev04 jeda2.0_noise0.10 SELECT9 0 tim 1.801 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=1 0 0
+Rev04 jeda2.0_noise0.10 SELECT9 37 tim 1.801 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=1 0 0
+Rev04 jeda2.0_noise0.10 SELECT9 0 integrasi 1.801 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=8 0 1
+Rev04 jeda2.0_noise0.10 SELECT9 37 integrasi 1.801 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=8 0 1
+Rev04 jeda2.0_Ct1.2 REQA 0 tim 2.017  EOF short=0 bits=8 0 0
+Rev04 jeda2.0_Ct1.2 REQA 37 tim 2.017  EOF short=0 bits=8 0 0
+Rev04 jeda2.0_Ct1.2 REQA 0 integrasi 2.017 26 EOF short=1 bits=7 0 1
+Rev04 jeda2.0_Ct1.2 REQA 37 integrasi 2.017 26 EOF short=1 bits=7 0 1
+Rev04 jeda2.0_Ct1.2 SEL 0 tim 2.017 93 20 EOF short=0 bits=1 0 0
+Rev04 jeda2.0_Ct1.2 SEL 37 tim 2.017 93 20 EOF short=0 bits=1 0 0
+Rev04 jeda2.0_Ct1.2 SEL 0 integrasi 2.017 93 20 EOF short=0 bits=8 0 1
+Rev04 jeda2.0_Ct1.2 SEL 37 integrasi 2.017 93 20 EOF short=0 bits=8 0 1
+Rev04 jeda2.0_Ct1.2 SELECT9 0 tim 2.017 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=1 0 0
+Rev04 jeda2.0_Ct1.2 SELECT9 37 tim 2.017 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=1 0 0
+Rev04 jeda2.0_Ct1.2 SELECT9 0 integrasi 2.017 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=8 0 1
+Rev04 jeda2.0_Ct1.2 SELECT9 37 integrasi 2.017 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=8 0 1

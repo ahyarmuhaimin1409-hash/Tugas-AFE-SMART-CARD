@@ -1,0 +1,26 @@
+RX01 4301 1001 6 - LOLOS
+RX03 4301 1001 12 - GAGAL
+RX11 4301 ?0?0 0 - GAGAL
+RX22 4301 1001 6 - LOLOS
+TX01 2301 - - 0 LOLOS
+TX02 2301 - - 1901 GAGAL
+TX03 2301 - - 178 GAGAL
+TX04 2301 - - 307 GAGAL
+PASS 64 kombinasi RX unik
+PASS 56 lolos kontrak tepi
+PASS regresi Cenv pada fase 0
+PASS regresi Cenv pada fase 180
+PASS 10 pola dengan akuisisi marker
+PASS 36 puncak AC pada batas satu bin
+PASS 18 identitas daya
+PASS FDT dua target, empat mode
+PASS target acuan 1172 nominal
+PASS target acuan 1172 early
+PASS target acuan 1172 late
+PASS target acuan 1172 reset_hold
+PASS target acuan 1236 nominal
+PASS target acuan 1236 early
+PASS target acuan 1236 late
+PASS target acuan 1236 reset_hold
+PASS 8 rangkaian PASS-FAIL-PASS
+PASS kontrol dan mutasi checker

@@ -1,0 +1,95 @@
+exit=0
+stderr Warning: can't find the initialization file spinit.
+stdout ******
+stdout ** ngspice-44.2 shared library
+stdout ** Creation Date: Sun Jan 12 08:19:15 UTC 2025
+stdout ******
+stdout ******
+stdout ** ngspice-44.2 : Circuit level simulation program
+stdout ** Compiled with KLU Direct Linear Solver
+stdout ** The U. C. Berkeley CAD Group
+stdout ** Copyright 1985-1994, Regents of the University of California.
+stdout ** Copyright 2001-2024, The ngspice team.
+stdout ** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+stdout ** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+stdout ** Creation Date: Sun Jan 12 08:19:15 UTC 2025
+stdout ******
+stdout Note: No compatibility mode selected!
+stdout Circuit: rev07 | picc 13.56 mhz - test bench and candidate discrete front-end
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout mask                                         1
+stdout drive                                        0
+stdout pri                                          0
+stdout pr                                           0
+stdout pcoil                                        0
+stdout tcoil                              1.69407e-21
+stdout rf                                 4.00198e-09
+stdout mid                                1.98971e-09
+stdout vdd                                        3.3
+stdout ref                                  0.0400468
+stdout env                                 0.00294626
+stdout vp                                  0.00132917
+stdout rx                                 3.30824e-05
+stdout xu1.diff                            -0.0387176
+stdout xu1.dec                            3.29997e-05
+stdout xu1.raw                            3.29997e-05
+stdout xu1.dl                             3.29997e-05
+stdout xu1.drv                            3.29997e-05
+stdout ja4                                3.30824e-05
+stdout pad4                               3.30824e-05
+stdout pad2                                         0
+stdout ja2                                          0
+stdout pad3                                         0
+stdout ja3                                          0
+stdout xu2.raw                            2.13251e-08
+stdout xu2.dl                             2.13251e-08
+stdout xu2.drv                            2.13251e-08
+stdout y                                  2.13161e-08
+stdout gate                               2.12347e-08
+stdout load                                1.1148e-10
+stdout drain                              1.11112e-10
+stdout b.xu2.braw#branch                 -4.26502e-10
+stdout b.xu1.bdiff#branch                           0
+stdout bdrive#branch                                0
+stdout bmask#branch                                 0
+stdout l1#branch                          8.00396e-10
+stdout lreader#branch                               0
+stdout e.xu2.ebuf#branch                 -4.51803e-13
+stdout e.xu1.ebuf#branch                  2.75763e-09
+stdout e.xu1.eraw#branch                 -6.59993e-07
+stdout ven#branch                                   0
+stdout vmod#branch                                  0
+stdout vdd#branch                        -4.92438e-06
+ Reference value :  5.91957e-06
+ Reference value :  1.34529e-05
+ Reference value :  2.06817e-05
+ Reference value :  2.68028e-05
+ Reference value :  3.21930e-05
+ Reference value :  3.93706e-05
+ Reference value :  4.68134e-05
+ Reference value :  5.42158e-05
+ Reference value :  6.16551e-05
+ Reference value :  6.88255e-05
+ Reference value :  7.61450e-05
+ Reference value :  8.29023e-05
+ Reference value :  9.01989e-05
+ Reference value :  9.75545e-05
+ Reference value :  1.04250e-04
+ Reference value :  1.11786e-04
+ Reference value :  1.18789e-04
+ Reference value :  1.24020e-04
+ Reference value :  1.31392e-04
+ Reference value :  1.38613e-04
+ Reference value :  1.45299e-04
+ Reference value :  1.52276e-04
+ Reference value :  1.58990e-04
+ Reference value :  1.66106e-04
+ Reference value :  1.72889e-04
+ Reference value :  1.79858e-04
+ Reference value :  1.86879e-04
+stdout No. of Data Rows : 200433

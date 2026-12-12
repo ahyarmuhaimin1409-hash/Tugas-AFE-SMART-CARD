@@ -1,0 +1,13 @@
+Langkah,Kondisi,Target,Nilai terukur,Catatan atau file osilogram,Status
+01,RF dan catu mati,Polaritas benar dan tidak ada hubung singkat,,,Belum
+02,FPGA dilepas dan RF mati,VDD 3.3 V dan REF tanpa ENV sekitar 0.040 V dan mengikuti ENV saat RF ada,,,Belum
+03,Medan lemah hingga nominal,Catat resonansi terpasang dan VP dua polaritas,,,Belum
+04,Pulsa ASK 2 us,RX rendah minimal 1.6 us tanpa pulsa ekstra,,,Belum
+05,JA4 belum dihubungkan,Periksa level rendah tinggi overshoot serta undershoot,,,Belum
+06,TX_EN rendah dengan TX_MOD aktif,Gate tetap rendah dan Q1 tidak aktif,,,Belum
+07,TX_EN tinggi dan subcarrier aktif,Rekam VGS VDS arus R12 dan daya,,,Belum
+08,Vivado sebelum pengkabelan,Port arah bank pin timing dua arah CDC DRC benar,,,Belum
+09,Siklus boot dan reset tanpa RF,Modulasi tidak aktif saat reset atau boot,,,Belum
+10,Reader dan board,Respons REQA ATQA dan waktu respons,,,Belum
+11,Reader dan board,Anticollision UID BCC,,,Belum
+12,Reader dan board,SELECT SAK CRC_A dan waktu respons,,,Belum

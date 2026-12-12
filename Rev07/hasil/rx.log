@@ -1,0 +1,17 @@
+nominal_REQA True 1
+lemah_REQA True 1
+nominal_SEL True 1
+lemah_SEL True 1
+detune_REQA True 1
+detune_SEL True 1
+kuat_REQA True 1
+kuat_SEL True 1
+lemah_SELECT9 True 1
+probe_REQA True 1
+nominal_SELECT9 True 1
+probe_SEL True 1
+detune_SELECT9 True 1
+probe_SELECT9 True 1
+kuat_SELECT9 True 1
+R1_lama 0 / 30
+R1_Rev05 30 / 30

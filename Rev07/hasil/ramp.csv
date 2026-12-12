@@ -1,0 +1,3 @@
+mod_toggle,gate_max_V,abs_Isupply_peak_mA,RFmax_off_V,inhibit_ok
+0,0.026904473989,792.04050284,1.3845799762e-05,1
+1,0.09703403774,792.04050284,7.3039239371e-05,1

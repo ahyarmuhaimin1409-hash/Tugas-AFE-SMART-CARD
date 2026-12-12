@@ -1,0 +1,1638 @@
+Rev03_lama nominal REQA 0 1.364 18.5 - jumlah EOF=0 0 GAGAL
+Rev03_lama nominal REQA 37 1.364 18.5 26 EOF short=1 bits=7 0 LOLOS
+Rev03_lama nominal SEL 0 1.364 18.5 - jumlah EOF=0 0 GAGAL
+Rev03_lama nominal SEL 37 1.364 18.5 93 20 EOF short=0 bits=8 0 LOLOS
+Rev03_lama jeda2.0 REQA 0 1.068 14.5 - jumlah EOF=0 0 GAGAL
+Rev03_lama jeda2.0 REQA 37 1.068 14.5 - jumlah EOF=0 0 GAGAL
+Rev03_lama jeda2.0 SEL 0 1.068 14.5 - jumlah EOF=0 0 GAGAL
+Rev03_lama jeda2.0 SEL 37 1.068 14.5 - jumlah EOF=0 0 GAGAL
+Rev03_lama jeda2.0_drive0.55 REQA 0 0.05 0.7 26 EOF short=1 bits=7 0 LOLOS
+Rev03_lama jeda2.0_drive0.55 REQA 37 0.05 0.7 26 EOF short=1 bits=7 0 LOLOS
+Rev03_lama jeda2.0_drive0.55 SEL 0 0.05 0.7 93 20 EOF short=0 bits=8 0 LOLOS
+Rev03_lama jeda2.0_drive0.55 SEL 37 0.05 0.7 93 20 EOF short=0 bits=8 0 LOLOS
+Rev03_lama jeda2.0_noise0.10 REQA 0 0.094 1.3 - jumlah EOF=0 0 GAGAL
+Rev03_lama jeda2.0_noise0.10 REQA 37 0.094 1.3 - jumlah EOF=0 0 GAGAL
+Rev03_lama jeda2.0_noise0.10 SEL 0 0.168 2.3 - jumlah EOF=0 0 GAGAL
+Rev03_lama jeda2.0_noise0.10 SEL 37 0.168 2.3 - jumlah EOF=0 0 GAGAL
+Rev03_lama jeda2.0_Ct1.2 REQA 0 1.468 19.9 26 EOF short=1 bits=7 0 LOLOS
+Rev03_lama jeda2.0_Ct1.2 REQA 37 1.468 19.9 26 EOF short=1 bits=7 0 LOLOS
+Rev03_lama jeda2.0_Ct1.2 SEL 0 1.468 19.9 93 20 EOF short=0 bits=8 0 LOLOS
+Rev03_lama jeda2.0_Ct1.2 SEL 37 1.468 19.9 93 20 EOF short=0 bits=8 0 LOLOS
+Rev04_baru nominal REQA 0 2.113 28.6 26 EOF short=1 bits=7 0 LOLOS
+Rev04_baru nominal REQA 37 2.113 28.6 26 EOF short=1 bits=7 0 LOLOS
+Rev04_baru nominal SEL 0 2.112 28.6 93 20 EOF short=0 bits=8 0 LOLOS
+Rev04_baru nominal SEL 37 2.112 28.6 93 20 EOF short=0 bits=8 0 LOLOS
+Rev04_baru nominal SELECT9 0 2.112 28.6 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=8 0 LOLOS
+Rev04_baru nominal SELECT9 37 2.112 28.6 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=8 0 LOLOS
+Rev04_baru jeda2.0 REQA 0 1.817 24.6 26 EOF short=1 bits=7 0 LOLOS
+Rev04_baru jeda2.0 REQA 37 1.817 24.6 26 EOF short=1 bits=7 0 LOLOS
+Rev04_baru jeda2.0 SEL 0 1.817 24.6 93 20 EOF short=0 bits=8 0 LOLOS
+Rev04_baru jeda2.0 SEL 37 1.817 24.6 93 20 EOF short=0 bits=8 0 LOLOS
+Rev04_baru jeda2.0 SELECT9 0 1.817 24.6 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=8 0 LOLOS
+Rev04_baru jeda2.0 SELECT9 37 1.817 24.6 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=8 0 LOLOS
+Rev04_baru jeda2.0_drive0.55 REQA 0 2.034 27.6 26 EOF short=1 bits=7 0 LOLOS
+Rev04_baru jeda2.0_drive0.55 REQA 37 2.034 27.6 26 EOF short=1 bits=7 0 LOLOS
+Rev04_baru jeda2.0_drive0.55 SEL 0 2.034 27.6 93 20 EOF short=0 bits=8 0 LOLOS
+Rev04_baru jeda2.0_drive0.55 SEL 37 2.034 27.6 93 20 EOF short=0 bits=8 0 LOLOS
+Rev04_baru jeda2.0_drive0.55 SELECT9 0 2.034 27.6 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=8 0 LOLOS
+Rev04_baru jeda2.0_drive0.55 SELECT9 37 2.034 27.6 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=8 0 LOLOS
+Rev04_baru jeda2.0_noise0.10 REQA 0 1.802 24.4 26 EOF short=1 bits=7 0 LOLOS
+Rev04_baru jeda2.0_noise0.10 REQA 37 1.802 24.4 26 EOF short=1 bits=7 0 LOLOS
+Rev04_baru jeda2.0_noise0.10 SEL 0 1.802 24.4 93 20 EOF short=0 bits=8 0 LOLOS
+Rev04_baru jeda2.0_noise0.10 SEL 37 1.802 24.4 93 20 EOF short=0 bits=8 0 LOLOS
+Rev04_baru jeda2.0_noise0.10 SELECT9 0 1.801 24.4 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=8 0 LOLOS
+Rev04_baru jeda2.0_noise0.10 SELECT9 37 1.801 24.4 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=8 0 LOLOS
+Rev04_baru jeda2.0_Ct1.2 REQA 0 2.017 27.3 26 EOF short=1 bits=7 0 LOLOS
+Rev04_baru jeda2.0_Ct1.2 REQA 37 2.017 27.3 26 EOF short=1 bits=7 0 LOLOS
+Rev04_baru jeda2.0_Ct1.2 SEL 0 2.017 27.3 93 20 EOF short=0 bits=8 0 LOLOS
+Rev04_baru jeda2.0_Ct1.2 SEL 37 2.017 27.3 93 20 EOF short=0 bits=8 0 LOLOS
+Rev04_baru jeda2.0_Ct1.2 SELECT9 0 2.017 27.3 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=8 0 LOLOS
+Rev04_baru jeda2.0_Ct1.2 SELECT9 37 2.017 27.3 93 70 04 a2 b3 c4 d1 2f 60 EOF short=0 bits=8 0 LOLOS
+[PASS] R1 REQA Short Frame decoded: 0x26 (last_rx_bit=0)
+[PASS] R1 Standard Frame decoded: 0x93 0x20 (parity_err=0)
+[PASS] R1 Parity Fault detected cleanly (parity_errs=1)
+=== ALL R1 RX DECODER TESTS PASSED ===
+04_verification/tb/tb_r1_rx.sv:208: $finish called at 414563139 (1ps)
+Generated <AUDIT>/test5/FPGA/05_fpga/mem/rf_stimulus.mem (175 active RLE segments + terminator, padded to 256 words)
+%Warning-WIDTHTRUNC: 02_rtl/r2_tx/tx_encoder.sv:28:28: Operator VAR 'LAST_CYC' expects 7 bits on the Initial value, but Initial value's SUB generates 32 bits.
+                                                     : ... note: In instance 'tb_demo.core.picc.u_r2_tx.u_tx_core'
+   28 |     localparam [CYC_W-1:0] LAST_CYC     = BIT_CYCLES - 1;
+      |                            ^~~~~~~~
+                     ... For warning description see https://verilator.org/warn/WIDTHTRUNC?v=5.032
+                     ... Use "/* verilator lint_off WIDTHTRUNC */" and lint_on around source to disable this message.
+%Warning-WIDTHTRUNC: 02_rtl/r2_tx/tx_encoder.sv:29:28: Operator VAR 'PREFETCH_CYC' expects 7 bits on the Initial value, but Initial value's SUB generates 32 bits.
+                                                     : ... note: In instance 'tb_demo.core.picc.u_r2_tx.u_tx_core'
+   29 |     localparam [CYC_W-1:0] PREFETCH_CYC = BIT_CYCLES - 2;
+      |                            ^~~~~~~~~~~~
+%Warning-WIDTHTRUNC: 02_rtl/r2_tx/tx_encoder.sv:30:28: Operator VAR 'HALF_CYC' expects 7 bits on the Initial value, but Initial value's DIVS generates 32 bits.
+                                                     : ... note: In instance 'tb_demo.core.picc.u_r2_tx.u_tx_core'
+   30 |     localparam [CYC_W-1:0] HALF_CYC     = BIT_CYCLES / 2;
+      |                            ^~~~~~~~
+%Warning-WIDTHTRUNC: 02_rtl/r2_tx/tx_encoder.sv:31:28: Operator VAR 'SUB_HALF' expects 4 bits on the Initial value, but Initial value's DIVS generates 32 bits.
+                                                     : ... note: In instance 'tb_demo.core.picc.u_r2_tx.u_tx_core'
+   31 |     localparam [SUB_W-1:0] SUB_HALF     = SUBCARRIER_DIV / 2;
+      |                            ^~~~~~~~
+%Warning-WIDTHTRUNC: arty_afe/tb_demo.sv:14:8: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'txfd' generates 32 bits.
+                                             : ... note: In instance 'tb_demo'
+   14 |     if(!txfd) $fatal(1,"trace");
+      |        ^
+%Warning-WIDTHTRUNC: arty_afe/tb_demo.sv:16:35: Logical operator IF expects 1 bit on the If, but If's VARREF 'txfd' generates 32 bits.
+                                              : ... note: In instance 'tb_demo'
+   16 | always @(afe_tx_out or afe_tx_en) if(txfd) $fdisplay(txfd,"%0.0f %0d %0d",$realtime*1000,afe_tx_en,afe_tx_out);
+      |                                   ^~
+%Warning-WIDTHTRUNC: arty_afe/tb_demo.sv:18:31: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'fd' generates 32 bits.
+                                              : ... note: In instance 'tb_demo'
+   18 |     fd=$fopen(edges,"r"); if (!fd) $fatal(1,"edges");
+      |                               ^
+%Warning-WIDTHEXPAND: arty_afe/tb_demo.sv:31:9: Operator ASSIGN expects 32 bits on the Assign RHS, but Assign RHS's SEL generates 15 bits.
+                                              : ... note: In instance 'tb_demo'
+   31 |         repeat(mem[i][14:0]) @(negedge clk);
+      |         ^~~~~~
+make: Entering directory '<AUDIT>/test5/FPGA/obj_dir'
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -c -o verilated.o <AUDIT>/dist/usr/share/verilator/include/verilated.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -c -o verilated_timing.o <AUDIT>/dist/usr/share/verilator/include/verilated_timing.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -c -o verilated_threads.o <AUDIT>/dist/usr/share/verilator/include/verilated_threads.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -x c++-header Vtb_demo__pch.h -o Vtb_demo__pch.h.fast.gch
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_demo__pch.h.fast -c -o Vtb_demo.o Vtb_demo.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_demo__pch.h.fast -c -o Vtb_demo___024root__DepSet_hf28f01c5__0.o Vtb_demo___024root__DepSet_hf28f01c5__0.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_demo__pch.h.fast -c -o Vtb_demo___024root__DepSet_hf28f01c5__1.o Vtb_demo___024root__DepSet_hf28f01c5__1.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_demo__pch.h.fast -c -o Vtb_demo___024root__DepSet_ha02f6ac2__0.o Vtb_demo___024root__DepSet_ha02f6ac2__0.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_demo__pch.h.fast -c -o Vtb_demo__main.o Vtb_demo__main.cpp
+g++   -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -x c++-header Vtb_demo__pch.h -o Vtb_demo__pch.h.slow.gch
+g++   -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_demo__pch.h.slow -c -o Vtb_demo___024root__Slow.o Vtb_demo___024root__Slow.cpp
+g++   -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_demo__pch.h.slow -c -o Vtb_demo___024root__DepSet_hf28f01c5__0__Slow.o Vtb_demo___024root__DepSet_hf28f01c5__0__Slow.cpp
+g++   -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_demo__pch.h.slow -c -o Vtb_demo___024root__DepSet_ha02f6ac2__0__Slow.o Vtb_demo___024root__DepSet_ha02f6ac2__0__Slow.cpp
+g++   -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_demo__pch.h.slow -c -o Vtb_demo__Syms.o Vtb_demo__Syms.cpp
+echo "" > Vtb_demo__ALL.verilator_deplist.tmp
+g++    verilated.o verilated_timing.o verilated_threads.o Vtb_demo__ALL.a    -pthread -lpthread -latomic   -o Vtb_demo
+rm Vtb_demo__ALL.verilator_deplist.tmp
+make: Leaving directory '<AUDIT>/test5/FPGA/obj_dir'
+- V e r i l a t i o n   R e p o r t: Verilator 5.032 2025-01-01 rev (Debian 5.032-1+b2)
+- Verilator: Built from 0.589 MB sources in 12 modules, into 0.960 MB in 9 C++ files needing 0.000 MB
+- Verilator: Walltime 27.990 s (elab=0.009, cvt=0.097, bld=27.833); cpu 0.158 s on 1 threads; alloced 17.523 MB
+reply 1: last comparator rising edge to TX enable 1175 Fc cycles
+TX 04
+TX 00
+reply 2: last comparator rising edge to TX enable 1175 Fc cycles
+TX 04
+TX a2
+TX b3
+TX c4
+TX d1
+reply 3: last comparator rising edge to TX enable 1239 Fc cycles
+TX 08
+TX b6
+TX dd
+PASS three replies
+- arty_afe/tb_demo.sv:65: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 2ms; walltime 0.019 s; speed 108.602 ms/s
+- Verilator: cpu 0.022 s on 1 threads; alloced 65 MB
+reply 1: last comparator rising edge to TX enable 1175 Fc cycles
+TX 04
+TX 00
+PASS analog REQA to digital ATQA
+- arty_afe/tb_demo.sv:64: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 367us; walltime 0.006 s; speed 58.967 ms/s
+- Verilator: cpu 0.006 s on 1 threads; alloced 65 MB
+ATQA dari i(Lreader): 04 00
+XT01 vs TX01 RMS (gate, RF, load), volts: [0.0, 0.0, 0.0]
+reply 1: last comparator rising edge to TX enable 1175 Fc cycles
+TX 04
+TX 00
+reply 2: last comparator rising edge to TX enable 1175 Fc cycles
+TX 04
+TX a2
+TX b3
+TX c4
+TX d1
+reply 3: last comparator rising edge to TX enable 1239 Fc cycles
+TX 08
+TX b6
+TX dd
+PASS three replies
+- arty_afe/tb_demo.sv:65: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 3ms; walltime 0.022 s; speed 113.687 ms/s
+- Verilator: cpu 0.022 s on 1 threads; alloced 65 MB
+
+[['REQA', 1172, 81.816224, np.float64(82.017343), np.float64(168.588), np.float64(168.634395), np.float64(86.818171), np.float64(1177.254), np.float64(5.254)], ['SEL', 1172, 185.651032, np.float64(185.851701), np.float64(272.443), np.float64(272.47704), np.float64(86.826008), np.float64(1177.361), np.float64(5.361)], ['SELECT9', 1236, 775.621534, np.float64(775.822138), np.float64(867.148), np.float64(867.19404), np.float64(91.572506), np.float64(1241.723), np.float64(5.723)]]
+%Warning-WIDTHTRUNC: 02_rtl/r2_tx/tx_encoder.sv:28:28: Operator VAR 'LAST_CYC' expects 7 bits on the Initial value, but Initial value's SUB generates 32 bits.
+                                                     : ... note: In instance 'tb_demo.core.picc.u_r2_tx.u_tx_core'
+   28 |     localparam [CYC_W-1:0] LAST_CYC     = BIT_CYCLES - 1;
+      |                            ^~~~~~~~
+                     ... For warning description see https://verilator.org/warn/WIDTHTRUNC?v=5.032
+                     ... Use "/* verilator lint_off WIDTHTRUNC */" and lint_on around source to disable this message.
+%Warning-WIDTHTRUNC: 02_rtl/r2_tx/tx_encoder.sv:29:28: Operator VAR 'PREFETCH_CYC' expects 7 bits on the Initial value, but Initial value's SUB generates 32 bits.
+                                                     : ... note: In instance 'tb_demo.core.picc.u_r2_tx.u_tx_core'
+   29 |     localparam [CYC_W-1:0] PREFETCH_CYC = BIT_CYCLES - 2;
+      |                            ^~~~~~~~~~~~
+%Warning-WIDTHTRUNC: 02_rtl/r2_tx/tx_encoder.sv:30:28: Operator VAR 'HALF_CYC' expects 7 bits on the Initial value, but Initial value's DIVS generates 32 bits.
+                                                     : ... note: In instance 'tb_demo.core.picc.u_r2_tx.u_tx_core'
+   30 |     localparam [CYC_W-1:0] HALF_CYC     = BIT_CYCLES / 2;
+      |                            ^~~~~~~~
+%Warning-WIDTHTRUNC: 02_rtl/r2_tx/tx_encoder.sv:31:28: Operator VAR 'SUB_HALF' expects 4 bits on the Initial value, but Initial value's DIVS generates 32 bits.
+                                                     : ... note: In instance 'tb_demo.core.picc.u_r2_tx.u_tx_core'
+   31 |     localparam [SUB_W-1:0] SUB_HALF     = SUBCARRIER_DIV / 2;
+      |                            ^~~~~~~~
+%Warning-WIDTHTRUNC: arty_afe/tb_demo.sv:14:8: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'txfd' generates 32 bits.
+                                             : ... note: In instance 'tb_demo'
+   14 |     if(!txfd) $fatal(1,"trace");
+      |        ^
+%Warning-WIDTHTRUNC: arty_afe/tb_demo.sv:16:35: Logical operator IF expects 1 bit on the If, but If's VARREF 'txfd' generates 32 bits.
+                                              : ... note: In instance 'tb_demo'
+   16 | always @(afe_tx_out or afe_tx_en) if(txfd) $fdisplay(txfd,"%0.0f %0d %0d",$realtime*1000,afe_tx_en,afe_tx_out);
+      |                                   ^~
+%Warning-WIDTHTRUNC: arty_afe/tb_demo.sv:18:31: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'fd' generates 32 bits.
+                                              : ... note: In instance 'tb_demo'
+   18 |     fd=$fopen(edges,"r"); if (!fd) $fatal(1,"edges");
+      |                               ^
+%Warning-WIDTHEXPAND: arty_afe/tb_demo.sv:31:9: Operator ASSIGN expects 32 bits on the Assign RHS, but Assign RHS's SEL generates 15 bits.
+                                              : ... note: In instance 'tb_demo'
+   31 |         repeat(mem[i][14:0]) @(negedge clk);
+      |         ^~~~~~
+make: Entering directory '<AUDIT>/test5/FPGA/obj_cal'
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -c -o verilated.o <AUDIT>/dist/usr/share/verilator/include/verilated.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -c -o verilated_timing.o <AUDIT>/dist/usr/share/verilator/include/verilated_timing.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -c -o verilated_threads.o <AUDIT>/dist/usr/share/verilator/include/verilated_threads.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -x c++-header Vtb_demo__pch.h -o Vtb_demo__pch.h.fast.gch
+g++   -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -x c++-header Vtb_demo__pch.h -o Vtb_demo__pch.h.slow.gch
+echo "" > Vtb_demo__ALL.verilator_deplist.tmp
+g++   -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_demo__pch.h.slow -c -o Vtb_demo___024root__Slow.o Vtb_demo___024root__Slow.cpp
+g++   -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_demo__pch.h.slow -c -o Vtb_demo___024root__DepSet_hf28f01c5__0__Slow.o Vtb_demo___024root__DepSet_hf28f01c5__0__Slow.cpp
+g++   -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_demo__pch.h.slow -c -o Vtb_demo___024root__DepSet_ha02f6ac2__0__Slow.o Vtb_demo___024root__DepSet_ha02f6ac2__0__Slow.cpp
+g++   -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_demo__pch.h.slow -c -o Vtb_demo__Syms.o Vtb_demo__Syms.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_demo__pch.h.fast -c -o Vtb_demo.o Vtb_demo.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_demo__pch.h.fast -c -o Vtb_demo___024root__DepSet_hf28f01c5__0.o Vtb_demo___024root__DepSet_hf28f01c5__0.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_demo__pch.h.fast -c -o Vtb_demo___024root__DepSet_hf28f01c5__1.o Vtb_demo___024root__DepSet_hf28f01c5__1.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_demo__pch.h.fast -c -o Vtb_demo___024root__DepSet_ha02f6ac2__0.o Vtb_demo___024root__DepSet_ha02f6ac2__0.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_demo__pch.h.fast -c -o Vtb_demo__main.o Vtb_demo__main.cpp
+g++    verilated.o verilated_timing.o verilated_threads.o Vtb_demo__ALL.a    -pthread -lpthread -latomic   -o Vtb_demo
+rm Vtb_demo__ALL.verilator_deplist.tmp
+make: Leaving directory '<AUDIT>/test5/FPGA/obj_cal'
+- V e r i l a t i o n   R e p o r t: Verilator 5.032 2025-01-01 rev (Debian 5.032-1+b2)
+- Verilator: Built from 0.589 MB sources in 12 modules, into 0.960 MB in 9 C++ files needing 0.000 MB
+- Verilator: Walltime 18.902 s (elab=0.009, cvt=0.098, bld=18.759); cpu 0.162 s on 3 threads; alloced 24.031 MB
+XT01 vs TX01 RMS (gate, RF, load), volts: [0.0, 0.0, 0.0]
+reply 1: last comparator rising edge to TX enable 1170 Fc cycles
+TX 04
+TX 00
+reply 2: last comparator rising edge to TX enable 1170 Fc cycles
+TX 04
+TX a2
+TX b3
+TX c4
+TX d1
+reply 3: last comparator rising edge to TX enable 1234 Fc cycles
+TX 08
+TX b6
+TX dd
+PASS three replies
+- arty_afe/tb_demo.sv:65: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 3ms; walltime 0.019 s; speed 129.798 ms/s
+- Verilator: cpu 0.020 s on 1 threads; alloced 65 MB
+
+[['REQA', 1172, 81.816224, np.float64(82.017343), np.float64(168.219), np.float64(168.264953), np.float64(86.448729), np.float64(1172.245), np.float64(0.245)], ['SEL', 1172, 185.651032, np.float64(185.851701), np.float64(272.074), np.float64(272.10804), np.float64(86.457008), np.float64(1172.357), np.float64(0.357)], ['SELECT9', 1236, 775.621534, np.float64(775.822138), np.float64(866.779), np.float64(866.82504), np.float64(91.203506), np.float64(1236.72), np.float64(0.72)]]
+Wrote <AUDIT>/test5/FPGA/05_fpga/mem/fw_picc_lane0.mem (2048 bytes)
+Wrote <AUDIT>/test5/FPGA/05_fpga/mem/fw_picc_lane1.mem (2048 bytes)
+Wrote <AUDIT>/test5/FPGA/05_fpga/mem/fw_picc_lane2.mem (2048 bytes)
+Wrote <AUDIT>/test5/FPGA/05_fpga/mem/fw_picc_lane3.mem (2048 bytes)
+Firmware ROM split OK: 4619 active bytes padded to 8192 B (first 6 bytes: 02 00 06 02 00 73)
+%Warning-WIDTHTRUNC: 02_rtl/r2_tx/tx_encoder.sv:28:28: Operator VAR 'LAST_CYC' expects 7 bits on the Initial value, but Initial value's SUB generates 32 bits.
+                                                     : ... note: In instance 'tb_afe_8051.u_soc.u_coproc.u_r2_tx.u_tx_core'
+   28 |     localparam [CYC_W-1:0] LAST_CYC     = BIT_CYCLES - 1;
+      |                            ^~~~~~~~
+                     ... For warning description see https://verilator.org/warn/WIDTHTRUNC?v=5.032
+                     ... Use "/* verilator lint_off WIDTHTRUNC */" and lint_on around source to disable this message.
+%Warning-WIDTHTRUNC: 02_rtl/r2_tx/tx_encoder.sv:29:28: Operator VAR 'PREFETCH_CYC' expects 7 bits on the Initial value, but Initial value's SUB generates 32 bits.
+                                                     : ... note: In instance 'tb_afe_8051.u_soc.u_coproc.u_r2_tx.u_tx_core'
+   29 |     localparam [CYC_W-1:0] PREFETCH_CYC = BIT_CYCLES - 2;
+      |                            ^~~~~~~~~~~~
+%Warning-WIDTHTRUNC: 02_rtl/r2_tx/tx_encoder.sv:30:28: Operator VAR 'HALF_CYC' expects 7 bits on the Initial value, but Initial value's DIVS generates 32 bits.
+                                                     : ... note: In instance 'tb_afe_8051.u_soc.u_coproc.u_r2_tx.u_tx_core'
+   30 |     localparam [CYC_W-1:0] HALF_CYC     = BIT_CYCLES / 2;
+      |                            ^~~~~~~~
+%Warning-WIDTHTRUNC: 02_rtl/r2_tx/tx_encoder.sv:31:28: Operator VAR 'SUB_HALF' expects 4 bits on the Initial value, but Initial value's DIVS generates 32 bits.
+                                                     : ... note: In instance 'tb_afe_8051.u_soc.u_coproc.u_r2_tx.u_tx_core'
+   31 |     localparam [SUB_W-1:0] SUB_HALF     = SUBCARRIER_DIV / 2;
+      |                            ^~~~~~~~
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_int.v:116:34: Bit extraction of array[1:0] requires 1 bit index, not 2 bits.
+                                                                  : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_int1'
+  116 | assign isrc_cur = int_proc ? isrc[int_dept_1] : 2'h0;
+      |                                  ^
+                     02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:455:1: ... note: In file included from 'oc8051_sfr.v'
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHEXPAND: 02_rtl/oc8051/rtl/verilog/oc8051_int.v:116:28: Operator COND expects 3 bits on the Conditional False, but Conditional False's CONST '2'h0' generates 2 bits.
+                                                                   : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_int1'
+  116 | assign isrc_cur = int_proc ? isrc[int_dept_1] : 2'h0;
+      |                            ^
+                      02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:455:1: ... note: In file included from 'oc8051_sfr.v'
+                      02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                      02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_int.v:118:25: Bit extraction of array[1:0] requires 1 bit index, not 2 bits.
+                                                                  : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_int1'
+  118 | assign cur_lev = int_lev[int_dept_1];
+      |                         ^
+                     02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:455:1: ... note: In file included from 'oc8051_sfr.v'
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_int.v:118:16: Operator ASSIGNW expects 1 bits on the Assign RHS, but Assign RHS's ARRAYSEL generates 2 bits.
+                                                                  : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_int1'
+  118 | assign cur_lev = int_lev[int_dept_1];
+      |                ^
+                     02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:455:1: ... note: In file included from 'oc8051_sfr.v'
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHEXPAND: 02_rtl/oc8051/rtl/verilog/oc8051_int.v:289:16: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '1'h0' generates 1 bits.
+                                                                   : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_int1'
+  289 |     int_lev[0] <= #1 1'b0;
+      |                ^~
+                      02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:455:1: ... note: In file included from 'oc8051_sfr.v'
+                      02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                      02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHEXPAND: 02_rtl/oc8051/rtl/verilog/oc8051_int.v:290:16: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '1'h0' generates 1 bits.
+                                                                   : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_int1'
+  290 |     int_lev[1] <= #1 1'b0;
+      |                ^~
+                      02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:455:1: ... note: In file included from 'oc8051_sfr.v'
+                      02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                      02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_int.v:297:11: Bit extraction of array[1:0] requires 1 bit index, not 2 bits.
+                                                                  : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_int1'
+  297 |    int_lev[int_dept] <= #1 1'b1;
+      |           ^
+                     02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:455:1: ... note: In file included from 'oc8051_sfr.v'
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHEXPAND: 02_rtl/oc8051/rtl/verilog/oc8051_int.v:297:22: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '1'h1' generates 1 bits.
+                                                                   : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_int1'
+  297 |    int_lev[int_dept] <= #1 1'b1;
+      |                      ^~
+                      02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:455:1: ... note: In file included from 'oc8051_sfr.v'
+                      02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                      02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_int.v:301:10: Bit extraction of array[1:0] requires 1 bit index, not 2 bits.
+                                                                  : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_int1'
+  301 |      isrc[int_dept] <= #1 3'b001;
+      |          ^
+                     02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:455:1: ... note: In file included from 'oc8051_sfr.v'
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_int.v:304:10: Bit extraction of array[1:0] requires 1 bit index, not 2 bits.
+                                                                  : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_int1'
+  304 |      isrc[int_dept] <= #1 3'b010;
+      |          ^
+                     02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:455:1: ... note: In file included from 'oc8051_sfr.v'
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_int.v:307:10: Bit extraction of array[1:0] requires 1 bit index, not 2 bits.
+                                                                  : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_int1'
+  307 |      isrc[int_dept] <= #1 3'b011;
+      |          ^
+                     02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:455:1: ... note: In file included from 'oc8051_sfr.v'
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_int.v:310:10: Bit extraction of array[1:0] requires 1 bit index, not 2 bits.
+                                                                  : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_int1'
+  310 |      isrc[int_dept] <= #1 3'b100;
+      |          ^
+                     02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:455:1: ... note: In file included from 'oc8051_sfr.v'
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_int.v:313:10: Bit extraction of array[1:0] requires 1 bit index, not 2 bits.
+                                                                  : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_int1'
+  313 |      isrc[int_dept] <= #1 3'b101;
+      |          ^
+                     02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:455:1: ... note: In file included from 'oc8051_sfr.v'
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_int.v:316:10: Bit extraction of array[1:0] requires 1 bit index, not 2 bits.
+                                                                  : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_int1'
+  316 |      isrc[int_dept] <= #1 3'b110;
+      |          ^
+                     02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:455:1: ... note: In file included from 'oc8051_sfr.v'
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_int.v:321:11: Bit extraction of array[1:0] requires 1 bit index, not 2 bits.
+                                                                  : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_int1'
+  321 |    int_lev[int_dept] <= #1 1'b0;
+      |           ^
+                     02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:455:1: ... note: In file included from 'oc8051_sfr.v'
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHEXPAND: 02_rtl/oc8051/rtl/verilog/oc8051_int.v:321:22: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '1'h0' generates 1 bits.
+                                                                   : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_int1'
+  321 |    int_lev[int_dept] <= #1 1'b0;
+      |                      ^~
+                      02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:455:1: ... note: In file included from 'oc8051_sfr.v'
+                      02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                      02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_int.v:325:10: Bit extraction of array[1:0] requires 1 bit index, not 2 bits.
+                                                                  : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_int1'
+  325 |      isrc[int_dept] <= #1 3'b001;
+      |          ^
+                     02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:455:1: ... note: In file included from 'oc8051_sfr.v'
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_int.v:328:10: Bit extraction of array[1:0] requires 1 bit index, not 2 bits.
+                                                                  : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_int1'
+  328 |      isrc[int_dept] <= #1 3'b010;
+      |          ^
+                     02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:455:1: ... note: In file included from 'oc8051_sfr.v'
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_int.v:331:10: Bit extraction of array[1:0] requires 1 bit index, not 2 bits.
+                                                                  : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_int1'
+  331 |      isrc[int_dept] <= #1 3'b011;
+      |          ^
+                     02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:455:1: ... note: In file included from 'oc8051_sfr.v'
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_int.v:334:10: Bit extraction of array[1:0] requires 1 bit index, not 2 bits.
+                                                                  : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_int1'
+  334 |      isrc[int_dept] <= #1 3'b100;
+      |          ^
+                     02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:455:1: ... note: In file included from 'oc8051_sfr.v'
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_int.v:337:10: Bit extraction of array[1:0] requires 1 bit index, not 2 bits.
+                                                                  : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_int1'
+  337 |      isrc[int_dept] <= #1 3'b101;
+      |          ^
+                     02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:455:1: ... note: In file included from 'oc8051_sfr.v'
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_int.v:340:10: Bit extraction of array[1:0] requires 1 bit index, not 2 bits.
+                                                                  : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_int1'
+  340 |      isrc[int_dept] <= #1 3'b110;
+      |          ^
+                     02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:455:1: ... note: In file included from 'oc8051_sfr.v'
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHEXPAND: 02_rtl/oc8051/rtl/verilog/oc8051_uart.v:241:16: Operator EQ expects 8 bits on the LHS, but LHS's SEL generates 2 bits.
+                                                                    : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_uatr1'
+  241 |   if (scon[7:6]==8'b10) begin  
+      |                ^~
+                      02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:427:1: ... note: In file included from 'oc8051_sfr.v'
+                      02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                      02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHEXPAND: 02_rtl/oc8051/rtl/verilog/oc8051_uart.v:303:20: Operator ASSIGNDLY expects 12 bits on the Assign RHS, but Assign RHS's CONST '10'hff' generates 10 bits.
+                                                                    : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_uatr1'
+  303 |       sbuf_rxd_tmp <= #1 10'h0ff;
+      |                    ^~
+                      02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:427:1: ... note: In file included from 'oc8051_sfr.v'
+                      02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                      02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHEXPAND: 02_rtl/oc8051/rtl/verilog/oc8051_uart.v:310:18: Operator ASSIGNDLY expects 12 bits on the Assign RHS, but Assign RHS's CONST '10'h1ff' generates 10 bits.
+                                                                    : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_uatr1'
+  310 |     sbuf_rxd_tmp <= #1 10'h1ff;
+      |                  ^~
+                      02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:427:1: ... note: In file included from 'oc8051_sfr.v'
+                      02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                      02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHEXPAND: 02_rtl/oc8051/rtl/verilog/oc8051_uart.v:322:16: Operator EQ expects 8 bits on the LHS, but LHS's SEL generates 2 bits.
+                                                                    : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_uatr1'
+  322 |   if (scon[7:6]==8'b10) begin  
+      |                ^~
+                      02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:427:1: ... note: In file included from 'oc8051_sfr.v'
+                      02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                      02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_psw.v:109:10: Operator ASSIGNDLY expects 7 bits on the Assign RHS, but Assign RHS's CONST '8'h0' generates 8 bits.
+                                                                  : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_sfr1.oc8051_psw1'
+  109 |     data <= #1 8'h00;
+      |          ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:370:1: ... note: In file included from 'oc8051_sfr.v'
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHEXPAND: 02_rtl/oc8051/rtl/verilog/oc8051_ram_256x8_two_bist.v:161:15: Bit extraction of array[256:0] requires 9 bit index, not 8 bits.
+                                                                                  : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_ram_top1.oc8051_idata'
+  161 |           buff[wr_addr] <= #1 wr_data;
+      |               ^
+                      02_rtl/oc8051/rtl/verilog/oc8051_ram_top.v:149:1: ... note: In file included from 'oc8051_ram_top.v'
+                      02_rtl/oc8051/rtl/verilog/oc8051_top.v:420:1: ... note: In file included from 'oc8051_top.v'
+                      02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHEXPAND: 02_rtl/oc8051/rtl/verilog/oc8051_ram_256x8_two_bist.v:173:29: Bit extraction of array[256:0] requires 9 bit index, not 8 bits.
+                                                                                  : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_ram_top1.oc8051_idata'
+  173 |           rd_data <= #1 buff[rd_addr];
+      |                             ^
+                      02_rtl/oc8051/rtl/verilog/oc8051_ram_top.v:149:1: ... note: In file included from 'oc8051_ram_top.v'
+                      02_rtl/oc8051/rtl/verilog/oc8051_top.v:420:1: ... note: In file included from 'oc8051_top.v'
+                      02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHEXPAND: 02_rtl/oc8051/rtl/verilog/oc8051_divide.v:89:20: Operator SHIFTL expects 16 bits on the LHS, but LHS's VARREF 'src2' generates 8 bits.
+                                                                     : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_alu1.oc8051_div1'
+   89 | assign cmp1 = src2 << ({2'h3 - cycle, 1'b0} + 3'h1);
+      |                    ^~
+                      02_rtl/oc8051/rtl/verilog/oc8051_alu.v:159:1: ... note: In file included from 'oc8051_alu.v'
+                      02_rtl/oc8051/rtl/verilog/oc8051_top.v:401:1: ... note: In file included from 'oc8051_top.v'
+                      02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHEXPAND: 02_rtl/oc8051/rtl/verilog/oc8051_divide.v:90:20: Operator SHIFTL expects 16 bits on the LHS, but LHS's VARREF 'src2' generates 8 bits.
+                                                                     : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_alu1.oc8051_div1'
+   90 | assign cmp0 = src2 << ({2'h3 - cycle, 1'b0} + 3'h0);
+      |                    ^~
+                      02_rtl/oc8051/rtl/verilog/oc8051_alu.v:159:1: ... note: In file included from 'oc8051_alu.v'
+                      02_rtl/oc8051/rtl/verilog/oc8051_top.v:401:1: ... note: In file included from 'oc8051_top.v'
+                      02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHEXPAND: 02_rtl/oc8051/rtl/verilog/oc8051_multiply.v:90:44: Operator COND expects 16 bits on the Conditional True, but Conditional True's SEL generates 2 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_alu1.oc8051_mul1'
+   90 | assign mul_result1 = src1 * (cycle == 2'h0 ? src2[7:6] 
+      |                                            ^
+                      02_rtl/oc8051/rtl/verilog/oc8051_alu.v:158:1: ... note: In file included from 'oc8051_alu.v'
+                      02_rtl/oc8051/rtl/verilog/oc8051_top.v:401:1: ... note: In file included from 'oc8051_top.v'
+                      02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHEXPAND: 02_rtl/oc8051/rtl/verilog/oc8051_multiply.v:91:44: Operator COND expects 16 bits on the Conditional True, but Conditional True's SEL generates 2 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_alu1.oc8051_mul1'
+   91 |                            : cycle == 2'h1 ? src2[5:4]
+      |                                            ^
+                      02_rtl/oc8051/rtl/verilog/oc8051_alu.v:158:1: ... note: In file included from 'oc8051_alu.v'
+                      02_rtl/oc8051/rtl/verilog/oc8051_top.v:401:1: ... note: In file included from 'oc8051_top.v'
+                      02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHEXPAND: 02_rtl/oc8051/rtl/verilog/oc8051_multiply.v:92:44: Operator COND expects 16 bits on the Conditional True, but Conditional True's SEL generates 2 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_alu1.oc8051_mul1'
+   92 |                            : cycle == 2'h2 ? src2[3:2]
+      |                                            ^
+                      02_rtl/oc8051/rtl/verilog/oc8051_alu.v:158:1: ... note: In file included from 'oc8051_alu.v'
+                      02_rtl/oc8051/rtl/verilog/oc8051_top.v:401:1: ... note: In file included from 'oc8051_top.v'
+                      02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHEXPAND: 02_rtl/oc8051/rtl/verilog/oc8051_multiply.v:92:44: Operator COND expects 16 bits on the Conditional False, but Conditional False's SEL generates 2 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_alu1.oc8051_mul1'
+   92 |                            : cycle == 2'h2 ? src2[3:2]
+      |                                            ^
+                      02_rtl/oc8051/rtl/verilog/oc8051_alu.v:158:1: ... note: In file included from 'oc8051_alu.v'
+                      02_rtl/oc8051/rtl/verilog/oc8051_top.v:401:1: ... note: In file included from 'oc8051_top.v'
+                      02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_memory_interface.v:468:12: Operator ASSIGNDLY expects 16 bits on the Assign RHS, but Assign RHS's CONST '23'h0' generates 23 bits.
+                                                                               : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_memory_interface1'
+  468 |     iadr_t <= #1 23'h0;
+      |            ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:523:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_memory_interface.v:501:13: Operator ASSIGNDLY expects 16 bits on the Assign RHS, but Assign RHS's CONST '23'h0' generates 23 bits.
+                                                                               : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_memory_interface1'
+  501 |     dadr_ot <= #1 23'h0;
+      |             ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:523:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_memory_interface.v:512:17: Operator ASSIGNDLY expects 16 bits on the Assign RHS, but Assign RHS's REPLICATE generates 23 bits.
+                                                                               : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_memory_interface1'
+  512 |         dadr_ot <= #1 {7'h0, dptr};
+      |                 ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:523:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_memory_interface.v:519:17: Operator ASSIGNDLY expects 16 bits on the Assign RHS, but Assign RHS's REPLICATE generates 23 bits.
+                                                                               : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_memory_interface1'
+  519 |         dadr_ot <= #1 {7'h0, dptr};
+      |                 ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:523:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_memory_interface.v:526:17: Operator ASSIGNDLY expects 16 bits on the Assign RHS, but Assign RHS's REPLICATE generates 23 bits.
+                                                                               : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_memory_interface1'
+  526 |         dadr_ot <= #1 {15'h0, ri};
+      |                 ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:523:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_memory_interface.v:533:17: Operator ASSIGNDLY expects 16 bits on the Assign RHS, but Assign RHS's REPLICATE generates 23 bits.
+                                                                               : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_memory_interface1'
+  533 |         dadr_ot <= #1 {15'h0, ri};
+      |                 ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:523:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_memory_interface.v:944:12: Operator ASSIGNDLY expects 16 bits on the Assign RHS, but Assign RHS's CONST '23'h0' generates 23 bits.
+                                                                               : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_memory_interface1'
+  944 |     pc_buf <= #1 23'h0;
+      |            ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:523:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHEXPAND: 02_rtl/oc8051/rtl/verilog/oc8051_memory_interface.v:1143:15: Operator ASSIGNDLY expects 8 bits on the Assign RHS, but Assign RHS's CONST '1'h0' generates 1 bits.
+                                                                                 : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_memory_interface1'
+ 1143 |     sp_r      <= #1 1'b0;
+      |               ^~
+                      02_rtl/oc8051/rtl/verilog/oc8051_top.v:523:1: ... note: In file included from 'oc8051_top.v'
+                      02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHEXPAND: 02_rtl/oc8051/rtl/verilog/oc8051_alu_src_sel.v:116:3: Operator CASE expects 3 bits on the Case expression, but Case expression's VARREF 'sel2' generates 2 bits.
+                                                                          : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_alu_src_sel1'
+  116 |   case (sel2) 
+      |   ^~~~
+                      02_rtl/oc8051/rtl/verilog/oc8051_top.v:442:1: ... note: In file included from 'oc8051_top.v'
+                      02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_ram_top.v:198:24: Operator ASSIGN expects 8 bits on the Assign RHS, but Assign RHS's REPLICATE generates 16 bits.
+                                                                      : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_ram_top1'
+  198 |       2'b10: wr_addr_m = {8'h00, 4'b0010, wr_addr[6:3]};
+      |                        ^
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:420:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_ram_top.v:199:24: Operator ASSIGN expects 8 bits on the Assign RHS, but Assign RHS's REPLICATE generates 16 bits.
+                                                                      : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_ram_top1'
+  199 |       2'b11: wr_addr_m = {8'h00, 1'b1, wr_addr[6:3], 3'b000};
+      |                        ^
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:420:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHEXPAND: 02_rtl/oc8051/rtl/verilog/oc8051_alu.v:162:13: Operator ASSIGNW expects 5 bits on the Assign RHS, but Assign RHS's REPLICATE generates 4 bits.
+                                                                   : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_alu1'
+  162 | assign add3 = {3'b000,srcCy};
+      |             ^
+                      02_rtl/oc8051/rtl/verilog/oc8051_top.v:401:1: ... note: In file included from 'oc8051_top.v'
+                      02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHEXPAND: 02_rtl/oc8051/rtl/verilog/oc8051_alu.v:178:13: Operator ASSIGNW expects 5 bits on the Assign RHS, but Assign RHS's REPLICATE generates 4 bits.
+                                                                   : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_alu1'
+  178 | assign sub3 = {1'b0,1'b0,1'b0,srcCy};
+      |             ^
+                      02_rtl/oc8051/rtl/verilog/oc8051_top.v:401:1: ... note: In file included from 'oc8051_top.v'
+                      02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1196:14: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1196 |     src_sel2 <= #1 3'b00;
+      |              ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1210:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1210 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1219:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1219 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1228:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1228 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1237:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1237 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1273:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1273 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1282:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1282 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1291:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1291 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1306:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1306 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1314:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1314 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1322:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1322 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1330:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1330 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1338:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1338 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1346:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1346 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1361:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1361 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1367:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1367 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1373:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1373 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1379:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1379 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1385:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1385 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1401:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1401 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1412:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1412 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1423:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1423 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1434:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1434 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1445:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1445 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1456:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h3' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1456 |               src_sel2 <= #1 3'b11;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1467:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h2' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1467 |               src_sel2 <= #1 3'b10;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1478:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h2' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1478 |               src_sel2 <= #1 3'b10;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1489:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h2' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1489 |               src_sel2 <= #1 3'b10;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1500:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1500 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1511:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1511 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1522:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1522 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1533:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1533 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1544:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1544 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1555:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h1' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1555 |               src_sel2 <= #1 3'b01;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1566:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1566 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1577:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h1' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1577 |               src_sel2 <= #1 3'b01;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1588:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h1' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1588 |               src_sel2 <= #1 3'b01;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1601:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1601 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1612:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1612 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1623:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1623 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1634:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h3' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1634 |               src_sel2 <= #1 3'b11;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1645:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h2' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1645 |               src_sel2 <= #1 3'b10;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1656:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h2' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1656 |               src_sel2 <= #1 3'b10;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1667:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1667 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1678:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1678 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1689:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1689 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1700:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1700 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1711:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1711 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1722:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1722 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1733:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1733 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1744:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h1' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1744 |               src_sel2 <= #1 3'b01;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1755:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1755 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1766:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h1' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1766 |               src_sel2 <= #1 3'b01;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1777:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h1' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1777 |               src_sel2 <= #1 3'b01;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1788:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h1' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1788 |               src_sel2 <= #1 3'b01;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1801:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1801 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1812:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h1' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1812 |               src_sel2 <= #1 3'b01;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1823:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1823 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1834:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h1' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1834 |               src_sel2 <= #1 3'b01;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1845:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1845 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1856:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h1' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1856 |               src_sel2 <= #1 3'b01;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1867:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1867 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1878:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1878 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1889:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1889 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1900:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1900 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1911:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1911 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1922:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h3' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1922 |               src_sel2 <= #1 3'b11;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1933:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h1' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1933 |               src_sel2 <= #1 3'b01;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1944:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1944 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1955:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1955 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1966:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1966 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1977:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1977 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1988:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1988 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1999:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 1999 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2010:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h2' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2010 |               src_sel2 <= #1 3'b10;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2021:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h2' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2021 |               src_sel2 <= #1 3'b10;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2032:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2032 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2043:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h2' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2043 |               src_sel2 <= #1 3'b10;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2054:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h2' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2054 |               src_sel2 <= #1 3'b10;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2065:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h2' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2065 |               src_sel2 <= #1 3'b10;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2076:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h2' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2076 |               src_sel2 <= #1 3'b10;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2087:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2087 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2098:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2098 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2109:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2109 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2120:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2120 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2131:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2131 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2142:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2142 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2153:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2153 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2164:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2164 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2175:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2175 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2186:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2186 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2197:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2197 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2208:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2208 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2219:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2219 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2230:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2230 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2241:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2241 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2252:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2252 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2263:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2263 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2274:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h3' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2274 |               src_sel2 <= #1 3'b11;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2285:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2285 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2296:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h1' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2296 |               src_sel2 <= #1 3'b01;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2307:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2307 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2318:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2318 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2329:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2329 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2340:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h1' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2340 |               src_sel2 <= #1 3'b01;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2351:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h1' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2351 |               src_sel2 <= #1 3'b01;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2362:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h1' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2362 |               src_sel2 <= #1 3'b01;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2373:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2373 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2384:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2384 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2395:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2395 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2406:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2406 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2417:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2417 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2428:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2428 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2439:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2439 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2450:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2450 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2461:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2461 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2472:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2472 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2483:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2483 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2494:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2494 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2505:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2505 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2516:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2516 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2527:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2527 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2538:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h3' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2538 |               src_sel2 <= #1 3'b11;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2549:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2549 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2560:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h1' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2560 |               src_sel2 <= #1 3'b01;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2571:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h1' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2571 |               src_sel2 <= #1 3'b01;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2582:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h1' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2582 |               src_sel2 <= #1 3'b01;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2593:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h1' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2593 |               src_sel2 <= #1 3'b01;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2604:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2604 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2615:24: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's CONST '3'h0' generates 3 bits.
+                                                                       : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2615 |               src_sel2 <= #1 3'b00;
+      |                        ^~
+                     02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                     02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHEXPAND: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2633:15: Operator ASSIGNDLY expects 8 bits on the Assign RHS, but Assign RHS's CONST '2'h0' generates 2 bits.
+                                                                        : ... note: In instance 'tb_afe_8051.u_soc.u_oc8051.oc8051_decoder1'
+ 2633 |   if (rst) op <= #1 2'b00;
+      |               ^~
+                      02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                      02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-WIDTHTRUNC: arty_afe/tb_afe_8051.sv:51:33: Logical operator LOGNOT expects 1 bit on the LHS, but LHS's VARREF 'fd' generates 32 bits.
+                                                  : ... note: In instance 'tb_afe_8051'
+   51 |         fd=$fopen(path,"r"); if(!fd) $fatal(1,"open EDGES");
+      |                                 ^
+%Warning-CASEX: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:173:9: Suggest casez (with ?'s) in place of casex (with X's)
+  173 |         casex (op_cur) 
+      |         ^~~~~
+                02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEX: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:192:9: Suggest casez (with ?'s) in place of casex (with X's)
+  192 |         casex (op_cur) 
+      |         ^~~~~
+                02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEX: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:339:9: Suggest casez (with ?'s) in place of casex (with X's)
+  339 |         casex (op_cur) 
+      |         ^~~~~
+                02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEX: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:402:9: Suggest casez (with ?'s) in place of casex (with X's)
+  402 |         casex (op_cur) 
+      |         ^~~~~
+                02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEX: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1206:9: Suggest casez (with ?'s) in place of casex (with X's)
+ 1206 |         casex (op_cur) 
+      |         ^~~~~
+                02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEX: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1302:9: Suggest casez (with ?'s) in place of casex (with X's)
+ 1302 |         casex (op_cur) 
+      |         ^~~~~
+                02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEX: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1358:9: Suggest casez (with ?'s) in place of casex (with X's)
+ 1358 |         casex (op_cur) 
+      |         ^~~~~
+                02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEX: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:1397:9: Suggest casez (with ?'s) in place of casex (with X's)
+ 1397 |         casex (op_cur) 
+      |         ^~~~~
+                02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEX: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2647:11: Suggest casez (with ?'s) in place of casex (with X's)
+ 2647 |           casex (op_in) 
+      |           ^~~~~
+                02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEINCOMPLETE: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2647:11: Case values incompletely covered (example pattern 0x0)
+ 2647 |           casex (op_in) 
+      |           ^~~~~
+                         02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                         02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEX: 02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:2694:5: Suggest casez (with ?'s) in place of casex (with X's)
+ 2694 |     casex (op_cur) 
+      |     ^~~~~
+                02_rtl/oc8051/rtl/verilog/oc8051_top.v:369:1: ... note: In file included from 'oc8051_top.v'
+                02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEX: 02_rtl/oc8051/rtl/verilog/oc8051_ram_top.v:188:3: Suggest casez (with ?'s) in place of casex (with X's)
+  188 |   casex ( {bit_addr, rd_addr[7]} ) 
+      |   ^~~~~
+                02_rtl/oc8051/rtl/verilog/oc8051_top.v:420:1: ... note: In file included from 'oc8051_top.v'
+                02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEX: 02_rtl/oc8051/rtl/verilog/oc8051_ram_top.v:196:3: Suggest casez (with ?'s) in place of casex (with X's)
+  196 |   casex ( {bit_addr_r, wr_addr[7]} ) 
+      |   ^~~~~
+                02_rtl/oc8051/rtl/verilog/oc8051_top.v:420:1: ... note: In file included from 'oc8051_top.v'
+                02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEX: 02_rtl/oc8051/rtl/verilog/oc8051_ram_top.v:204:3: Suggest casez (with ?'s) in place of casex (with X's)
+  204 |   casex ( {bit_addr_r, bit_select} ) 
+      |   ^~~~~
+                02_rtl/oc8051/rtl/verilog/oc8051_top.v:420:1: ... note: In file included from 'oc8051_top.v'
+                02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEINCOMPLETE: 02_rtl/oc8051/rtl/verilog/oc8051_alu_src_sel.v:97:3: Case values incompletely covered (example pattern 0x6)
+   97 |   case (sel1) 
+      |   ^~~~
+                         02_rtl/oc8051/rtl/verilog/oc8051_top.v:442:1: ... note: In file included from 'oc8051_top.v'
+                         02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEINCOMPLETE: 02_rtl/oc8051/rtl/verilog/oc8051_alu_src_sel.v:116:3: Case values incompletely covered (example pattern 0x4)
+  116 |   case (sel2) 
+      |   ^~~~
+                         02_rtl/oc8051/rtl/verilog/oc8051_top.v:442:1: ... note: In file included from 'oc8051_top.v'
+                         02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEINCOMPLETE: 02_rtl/oc8051/rtl/verilog/oc8051_indi_addr.v:100:7: Case values incompletely covered (example pattern 0x2)
+  100 |       case (wr_addr) 
+      |       ^~~~
+                         02_rtl/oc8051/rtl/verilog/oc8051_top.v:508:1: ... note: In file included from 'oc8051_top.v'
+                         02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEINCOMPLETE: 02_rtl/oc8051/rtl/verilog/oc8051_memory_interface.v:426:3: Case values incompletely covered (example pattern 0x4)
+  426 |   case (wr_sel) 
+      |   ^~~~
+                         02_rtl/oc8051/rtl/verilog/oc8051_top.v:523:1: ... note: In file included from 'oc8051_top.v'
+                         02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEINCOMPLETE: 02_rtl/oc8051/rtl/verilog/oc8051_memory_interface.v:507:5: Case values incompletely covered (example pattern 0x4)
+  507 |     case (mem_act) 
+      |     ^~~~
+                         02_rtl/oc8051/rtl/verilog/oc8051_top.v:523:1: ... note: In file included from 'oc8051_top.v'
+                         02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEX: 02_rtl/oc8051/rtl/verilog/oc8051_memory_interface.v:686:9: Suggest casez (with ?'s) in place of casex (with X's)
+  686 |         casex (op1_out) 
+      |         ^~~~~
+                02_rtl/oc8051/rtl/verilog/oc8051_top.v:523:1: ... note: In file included from 'oc8051_top.v'
+                02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEINCOMPLETE: 02_rtl/oc8051/rtl/verilog/oc8051_memory_interface.v:948:7: Case values incompletely covered (example pattern 0x7)
+  948 |       case (pc_wr_sel) 
+      |       ^~~~
+                         02_rtl/oc8051/rtl/verilog/oc8051_top.v:523:1: ... note: In file included from 'oc8051_top.v'
+                         02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEINCOMPLETE: 02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:593:5: Case values incompletely covered (example pattern 0x0)
+  593 |     case (adr0) 
+      |     ^~~~
+                         02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                         02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEINCOMPLETE: 02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:669:5: Case values incompletely covered (example pattern 0x0)
+  669 |     case (adr0[7:3]) 
+      |     ^~~~
+                         02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                         02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEINCOMPLETE: 02_rtl/oc8051/rtl/verilog/oc8051_psw.v:121:7: Case values incompletely covered (example pattern 0x0)
+  121 |       case (set) 
+      |       ^~~~
+                         02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:370:1: ... note: In file included from 'oc8051_sfr.v'
+                         02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                         02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEINCOMPLETE: 02_rtl/oc8051/rtl/verilog/oc8051_ports.v:194:7: Case values incompletely covered (example pattern 0x0)
+  194 |       case (wr_addr[7:3]) 
+      |       ^~~~
+                         02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:388:1: ... note: In file included from 'oc8051_sfr.v'
+                         02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                         02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEINCOMPLETE: 02_rtl/oc8051/rtl/verilog/oc8051_ports.v:174:7: Case values incompletely covered (example pattern 0x0)
+  174 |       case (wr_addr) 
+      |       ^~~~
+                         02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:388:1: ... note: In file included from 'oc8051_sfr.v'
+                         02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                         02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEINCOMPLETE: 02_rtl/oc8051/rtl/verilog/oc8051_uart.v:289:5: Case values incompletely covered (example pattern 0x0)
+  289 |     case (re_count) 
+      |     ^~~~
+                         02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:427:1: ... note: In file included from 'oc8051_sfr.v'
+                         02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                         02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEINCOMPLETE: 02_rtl/oc8051/rtl/verilog/oc8051_int.v:192:4: Case values incompletely covered (example pattern 0x1)
+  192 |    case (wr_addr[2:0]) 
+      |    ^~~~
+                         02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:455:1: ... note: In file included from 'oc8051_sfr.v'
+                         02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                         02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-CASEINCOMPLETE: 02_rtl/oc8051/rtl/verilog/oc8051_tc.v:203:6: Case values incompletely covered (example pattern 0x3)
+  203 |      case (tmod[5:4]) 
+      |      ^~~~
+                         02_rtl/oc8051/rtl/verilog/oc8051_sfr.v:483:1: ... note: In file included from 'oc8051_sfr.v'
+                         02_rtl/oc8051/rtl/verilog/oc8051_top.v:603:1: ... note: In file included from 'oc8051_top.v'
+                         02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-LATCH: 02_rtl/oc8051/rtl/verilog/oc8051_alu.v:197:1: Latch inferred for signal 'tb_afe_8051.u_soc.u_oc8051.oc8051_alu1.da_tmp' (not all control paths of combinational always assign a value)
+                                                            : ... Suggest use of always_latch for intentional latches
+  197 | always @(op_code or src1 or src2 or srcCy or srcAc or bit_in or src3 or mulsrc1
+      | ^~~~~~
+                02_rtl/oc8051/rtl/verilog/oc8051_top.v:401:1: ... note: In file included from 'oc8051_top.v'
+                02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-LATCH: 02_rtl/oc8051/rtl/verilog/oc8051_alu.v:197:1: Latch inferred for signal 'tb_afe_8051.u_soc.u_oc8051.oc8051_alu1.da_tmp1' (not all control paths of combinational always assign a value)
+                                                            : ... Suggest use of always_latch for intentional latches
+  197 | always @(op_code or src1 or src2 or srcCy or srcAc or bit_in or src3 or mulsrc1
+      | ^~~~~~
+                02_rtl/oc8051/rtl/verilog/oc8051_top.v:401:1: ... note: In file included from 'oc8051_top.v'
+                02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-LATCH: 02_rtl/oc8051/rtl/verilog/oc8051_memory_interface.v:918:1: Latch inferred for signal 'tb_afe_8051.u_soc.u_oc8051.oc8051_memory_interface1.pcs_cy' (not all control paths of combinational always assign a value)
+                                                                         : ... Suggest use of always_latch for intentional latches
+  918 | always @(pcs_source or pc or pcs_cy)
+      | ^~~~~~
+                02_rtl/oc8051/rtl/verilog/oc8051_top.v:523:1: ... note: In file included from 'oc8051_top.v'
+                02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-LATCH: 02_rtl/oc8051/rtl/verilog/oc8051_memory_interface.v:918:1: Latch inferred for signal 'tb_afe_8051.u_soc.u_oc8051.oc8051_memory_interface1.pcs_result' (not all control paths of combinational always assign a value)
+                                                                         : ... Suggest use of always_latch for intentional latches
+  918 | always @(pcs_source or pc or pcs_cy)
+      | ^~~~~~
+                02_rtl/oc8051/rtl/verilog/oc8051_top.v:523:1: ... note: In file included from 'oc8051_top.v'
+                02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+%Warning-UNOPTFLAT: 02_rtl/oc8051/rtl/verilog/oc8051_top.v:341:13: Signal unoptimizable: Circular combinational logic: 'tb_afe_8051.u_soc.u_oc8051.comp_sel'
+  341 | wire [1:0]  comp_sel;  
+      |             ^~~~~~~~
+                    02_rtl/r4_fdt_soc/soc_picc_8051_top.sv:89:1: ... note: In file included from 'soc_picc_8051_top.sv'
+                    02_rtl/oc8051/rtl/verilog/oc8051_top.v:341:13:      Example path: tb_afe_8051.u_soc.u_oc8051.comp_sel
+                    02_rtl/oc8051/rtl/verilog/oc8051_comp.v:90:1:      Example path: ALWAYS
+                    02_rtl/oc8051/rtl/verilog/oc8051_comp.v:85:5:      Example path: tb_afe_8051.u_soc.u_oc8051.oc8051_comp1.eq_r
+                    02_rtl/oc8051/rtl/verilog/oc8051_decoder.v:169:1:      Example path: ALWAYS
+                    02_rtl/oc8051/rtl/verilog/oc8051_top.v:341:13:      Example path: tb_afe_8051.u_soc.u_oc8051.comp_sel
+make: Entering directory '<AUDIT>/test5/FPGA/obj_8051'
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -c -o verilated.o <AUDIT>/dist/usr/share/verilator/include/verilated.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -c -o verilated_timing.o <AUDIT>/dist/usr/share/verilator/include/verilated_timing.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -c -o verilated_threads.o <AUDIT>/dist/usr/share/verilator/include/verilated_threads.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -x c++-header Vtb_afe_8051__pch.h -o Vtb_afe_8051__pch.h.fast.gch
+g++   -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -x c++-header Vtb_afe_8051__pch.h -o Vtb_afe_8051__pch.h.slow.gch
+echo "" > Vtb_afe_8051__ALL.verilator_deplist.tmp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_afe_8051__pch.h.fast -c -o Vtb_afe_8051.o Vtb_afe_8051.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_afe_8051__pch.h.fast -c -o Vtb_afe_8051___024root__DepSet_h21709228__0.o Vtb_afe_8051___024root__DepSet_h21709228__0.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_afe_8051__pch.h.fast -c -o Vtb_afe_8051___024root__DepSet_hdc134baf__0.o Vtb_afe_8051___024root__DepSet_hdc134baf__0.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_afe_8051__pch.h.fast -c -o Vtb_afe_8051___024root__DepSet_hdc134baf__1.o Vtb_afe_8051___024root__DepSet_hdc134baf__1.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_afe_8051__pch.h.fast -c -o Vtb_afe_8051___024root__DepSet_hdc134baf__2.o Vtb_afe_8051___024root__DepSet_hdc134baf__2.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_afe_8051__pch.h.fast -c -o Vtb_afe_8051___024root__DepSet_hdc134baf__3.o Vtb_afe_8051___024root__DepSet_hdc134baf__3.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_afe_8051__pch.h.fast -c -o Vtb_afe_8051___024root__DepSet_hdc134baf__4.o Vtb_afe_8051___024root__DepSet_hdc134baf__4.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_afe_8051__pch.h.fast -c -o Vtb_afe_8051___024root__DepSet_hdc134baf__5.o Vtb_afe_8051___024root__DepSet_hdc134baf__5.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_afe_8051__pch.h.fast -c -o Vtb_afe_8051___024root__DepSet_hdc134baf__6.o Vtb_afe_8051___024root__DepSet_hdc134baf__6.cpp
+g++ -Os  -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_afe_8051__pch.h.fast -c -o Vtb_afe_8051__main.o Vtb_afe_8051__main.cpp
+g++   -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_afe_8051__pch.h.slow -c -o Vtb_afe_8051__ConstPool_0.o Vtb_afe_8051__ConstPool_0.cpp
+g++   -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_afe_8051__pch.h.slow -c -o Vtb_afe_8051___024root__Slow.o Vtb_afe_8051___024root__Slow.cpp
+g++   -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_afe_8051__pch.h.slow -c -o Vtb_afe_8051___024root__DepSet_h21709228__0__Slow.o Vtb_afe_8051___024root__DepSet_h21709228__0__Slow.cpp
+g++   -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_afe_8051__pch.h.slow -c -o Vtb_afe_8051___024root__DepSet_hdc134baf__0__Slow.o Vtb_afe_8051___024root__DepSet_hdc134baf__0__Slow.cpp
+g++   -I.  -MMD -I<AUDIT>/dist/usr/share/verilator/include -I<AUDIT>/dist/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -include Vtb_afe_8051__pch.h.slow -c -o Vtb_afe_8051__Syms.o Vtb_afe_8051__Syms.cpp
+g++    verilated.o verilated_timing.o verilated_threads.o Vtb_afe_8051__ALL.a    -pthread -lpthread -latomic   -o Vtb_afe_8051
+rm Vtb_afe_8051__ALL.verilator_deplist.tmp
+make: Leaving directory '<AUDIT>/test5/FPGA/obj_8051'
+- V e r i l a t i o n   R e p o r t: Verilator 5.032 2025-01-01 rev (Debian 5.032-1+b2)
+- Verilator: Built from 1.106 MB sources in 37 modules, into 6.623 MB in 15 C++ files needing 0.000 MB
+- Verilator: Walltime 47.917 s (elab=0.033, cvt=0.484, bld=47.182); cpu 0.902 s on 3 threads; alloced 60.043 MB
+[SOC-MON cyc=7] 8051 MOVX WR 0x8000 = 0x00
+[SOC-MON cyc=11] 8051 MOVX WR 0x8001 = 0x80
+[SOC-MON cyc=701] 8051 MOVX WR 0x8000 = 0x00
+[SOC-MON cyc=705] 8051 MOVX WR 0x8001 = 0x02
+[SOC-MON cyc=708] 8051 MOVX WR 0x8001 = 0x0c
+[SOC-MON cyc=711] 8051 MOVX WR 0x8001 = 0x80
+[SOC-MON cyc=769] 8051 MOVX WR 0x8000 = 0x21
+[SOC-MON cyc=787] 8051 MOVX RD 0x800f -> 0xa1
+[PASS] Real OC8051 Boot Complete at cyc=788! P1=0x5a, HW_ID=0xA1 verified!
+[SOC-MON cyc=2629] RX_EOF detected (rx_cnt=0, short=1, last_bit=0)
+[SOC-MON cyc=2734] 8051 MOVX RD 0x8004 -> 0x26
+[SOC-MON cyc=2897] 8051 MOVX WR 0x8005 = 0x04
+[SOC-MON cyc=2916] 8051 MOVX WR 0x8005 = 0x00
+[SOC-MON cyc=2976] 8051 MOVX WR 0x8000 = 0x23
+[SOC-MON cyc=2980] 8051 MOVX WR 0x8001 = 0x01 (TX_ARM! delta_from_EOF = 351 cycles)
+[PASS] SOC-SIM Reply #1 (Real 8051 Firmware ATQA): 04 00
+[SOC-MON cyc=6167] 8051 MOVX WR 0x8000 = 0x21
+[SOC-MON cyc=11497] RX_EOF detected (rx_cnt=2, short=0, last_bit=0)
+[SOC-MON cyc=11594] 8051 MOVX RD 0x8004 -> 0x93
+[SOC-MON cyc=11613] 8051 MOVX RD 0x8004 -> 0x20
+[SOC-MON cyc=11843] 8051 MOVX WR 0x8005 = 0x04
+[SOC-MON cyc=11862] 8051 MOVX WR 0x8005 = 0xa2
+[SOC-MON cyc=11881] 8051 MOVX WR 0x8005 = 0xb3
+[SOC-MON cyc=11900] 8051 MOVX WR 0x8005 = 0xc4
+[SOC-MON cyc=11919] 8051 MOVX WR 0x8005 = 0xd1
+[SOC-MON cyc=11979] 8051 MOVX WR 0x8000 = 0x23
+[SOC-MON cyc=11983] 8051 MOVX WR 0x8001 = 0x01 (TX_ARM! delta_from_EOF = 486 cycles)
+[PASS] SOC-SIM Reply #2 (Real 8051 Firmware UID+BCC): 04 a2 b3 c4 d1
+[SOC-MON cyc=18486] 8051 MOVX WR 0x8000 = 0x21
+[SOC-MON cyc=31088] RX_EOF detected (rx_cnt=9, short=0, last_bit=1)
+[SOC-MON cyc=31187] 8051 MOVX RD 0x8004 -> 0x93
+[SOC-MON cyc=31206] 8051 MOVX RD 0x8004 -> 0x70
+[SOC-MON cyc=31225] 8051 MOVX RD 0x8004 -> 0x04
+[SOC-MON cyc=31244] 8051 MOVX RD 0x8004 -> 0xa2
+[SOC-MON cyc=31263] 8051 MOVX RD 0x8004 -> 0xb3
+[SOC-MON cyc=31282] 8051 MOVX RD 0x8004 -> 0xc4
+[SOC-MON cyc=31301] 8051 MOVX RD 0x8004 -> 0xd1
+[SOC-MON cyc=31320] 8051 MOVX RD 0x8004 -> 0x2f
+[SOC-MON cyc=31339] 8051 MOVX RD 0x8004 -> 0x60
+[SOC-MON cyc=31473] 8051 MOVX WR 0x8001 = 0x10
+[SOC-MON cyc=31583] 8051 MOVX RD 0x800d -> 0x2f
+[SOC-MON cyc=31587] 8051 MOVX RD 0x800e -> 0x60
+[SOC-MON cyc=31837] 8051 MOVX WR 0x8005 = 0x08
+[SOC-MON cyc=31898] 8051 MOVX WR 0x8000 = 0x27
+[SOC-MON cyc=31902] 8051 MOVX WR 0x8001 = 0x01 (TX_ARM! delta_from_EOF = 814 cycles)
+[PASS] SOC-SIM Reply #3 (Real 8051 Firmware SAK+CRC_A): 08 b6 dd
+[SOC-MON cyc=35779] 8051 MOVX WR 0x8000 = 0x25
+[PASS] All SOC LED status flags asserted (hw_id_ok=1, rx_seen=1, crc_ok=1, tx_seen=1)
+=== ALL REAL OC8051 + FIRMWARE fw_picc_full.mem SOC-SIM TESTS PASSED ===
+- arty_afe/tb_afe_8051.sv:235: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 3ms; walltime 4.301 s; speed 614.786 us/s
+- Verilator: cpu 4.294 s on 1 threads; alloced 66 MB
